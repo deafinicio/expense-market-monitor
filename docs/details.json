@@ -4030,13 +4030,6 @@
     "reviews": [],
     "updated_at": "2026-11-23T09:01:33.366452+00:00"
   },
-  "app_store:6780240293": {
-    "price": "Free",
-    "price_value": 0.0,
-    "currency": "USD",
-    "reviews": [],
-    "updated_at": "2026-11-23T09:01:34.718773+00:00"
-  },
   "google_play:com.reciptix.spentrip": {
     "price": "Free",
     "price_value": 0.0,
@@ -4446,13 +4439,6 @@
     "reviews": [],
     "updated_at": "2026-11-29T08:44:56.226945+00:00"
   },
-  "app_store:6761502692": {
-    "price": "Free",
-    "price_value": 0.0,
-    "currency": "USD",
-    "reviews": [],
-    "updated_at": "2026-11-29T08:44:57.731075+00:00"
-  },
   "google_play:com.cuentate.aimoney": {
     "price": "Free",
     "price_value": 0.0,
@@ -4581,29 +4567,6 @@
     "currency": "USD",
     "reviews": [],
     "updated_at": "2026-11-30T09:52:23.360968+00:00"
-  },
-  "google_play:at.markushi.expensemanager": {
-    "price": "Free",
-    "price_value": 0.0,
-    "currency": "USD",
-    "reviews": [
-      {
-        "rating": 1,
-        "text": "All was well for 6 months but last week the app started crashing and stopped openjng. Waited a week for it to get okay. But never did. So uninstalled and install again. Now all my data is wiped. There was no restore also. The app should have a sign in option to store the data in such cases.",
-        "date": "2021-06-11"
-      },
-      {
-        "rating": 1,
-        "text": "Need Improvements In UI.",
-        "date": "2021-07-02"
-      },
-      {
-        "rating": 1,
-        "text": "The app is really helpful, i even paid for the full feature !, but please fix the google drive sync feature, it's always reverted to disable everytime i tried to turn on the sync. the repair center wiped my phone, and sure enough, also my data in the app, and i can't restore the data.",
-        "date": "2021-07-15"
-      }
-    ],
-    "updated_at": "2026-11-30T09:52:25.238877+00:00"
   },
   "google_play:com.tuxedolab.paycheckbuddy": {
     "price": "Free",
@@ -5101,29 +5064,6 @@
     ],
     "updated_at": "2026-12-02T22:44:12.504379+00:00"
   },
-  "google_play:balance.money.manager.flivion": {
-    "price": "Free",
-    "price_value": 0.0,
-    "currency": "USD",
-    "reviews": [
-      {
-        "rating": 1,
-        "text": "For google backup u hv to pay?",
-        "date": "2025-10-11"
-      },
-      {
-        "rating": 1,
-        "text": "No accounts section",
-        "date": "2026-03-14"
-      },
-      {
-        "rating": 1,
-        "text": "now this app reduce it facilities. now it cannot backup export Excel or PDF",
-        "date": "2026-04-24"
-      }
-    ],
-    "updated_at": "2026-12-02T22:44:13.551836+00:00"
-  },
   "google_play:com.brightapps.moneymanager": {
     "price": "Free",
     "price_value": 0.0,
@@ -5192,29 +5132,6 @@
       }
     ],
     "updated_at": "2026-12-02T22:44:21.309802+00:00"
-  },
-  "google_play:com.mountform.wimm": {
-    "price": "Free",
-    "price_value": 0.0,
-    "currency": "USD",
-    "reviews": [
-      {
-        "rating": 1,
-        "text": "Great app 👍👍👍👍👍👍👍👍👍👍👍👍👍👍",
-        "date": "2022-02-17"
-      },
-      {
-        "rating": 1,
-        "text": "Very decent set of features if you get the premium version. But that's also where the problem starts. The premium licence is not linked to your play store account. It just stays as device's local data, meaning that if you clear your data or upgrade your device, you lose the money you paid for premium. Tried to contact support several times and no luck. Also be aware the backups in google drive are saved as private app data, meaning you can never download the actual backup file.",
-        "date": "2023-11-03"
-      },
-      {
-        "rating": 2,
-        "text": "Can't use it properly, doesn't have my currency. Looks weird to put in real numbers in a foreign currency. Looks neat and tidy, though, but I sort of expected this to be, eh, modern, made for the digital world. Cash? Never wear it, too tacky. No seriously, I don't keep cash cos I don't want to be picked.",
-        "date": "2020-11-03"
-      }
-    ],
-    "updated_at": "2026-12-02T22:44:25.673131+00:00"
   },
   "google_play:com.youneedabudget.evergreen.app": {
     "price": "Free",
@@ -5312,29 +5229,6 @@
     ],
     "updated_at": "2026-12-04T02:01:07.367449+00:00"
   },
-  "google_play:com.mybudgety.budgety": {
-    "price": "Free",
-    "price_value": 0.0,
-    "currency": "USD",
-    "reviews": [
-      {
-        "rating": 1,
-        "text": "Can't set currency it's broken",
-        "date": "2024-06-09"
-      },
-      {
-        "rating": 1,
-        "text": "Plaid Sucks! Paywall to connect your accounts except i've tried four different canadian banking institutions that are listed in the app and after every successful login to sign my account up, it says that it cannot complete!. Don't waste your money.",
-        "date": "2025-12-04"
-      },
-      {
-        "rating": 1,
-        "text": "paid for this app then it stopped syncing with my bank. i have to type email and password each time i want to log in and i keep trying to reset my bank sync but nothing happens. it was syncing fine in the beginning on the free trial but i cant reccomend the paid verson",
-        "date": "2026-07-28"
-      }
-    ],
-    "updated_at": "2026-12-04T02:01:08.606629+00:00"
-  },
   "google_play:com.disrapp.coinkeeper3": {
     "price": "Free",
     "price_value": 0.0,
@@ -5357,19 +5251,6 @@
       }
     ],
     "updated_at": "2026-12-04T02:01:10.348967+00:00"
-  },
-  "google_play:com.telecomp.budget": {
-    "price": "Free",
-    "price_value": 0.0,
-    "currency": "USD",
-    "reviews": [
-      {
-        "rating": 5,
-        "text": "Exactly what I needed.",
-        "date": "2026-07-14"
-      }
-    ],
-    "updated_at": "2026-12-04T02:01:12.781812+00:00"
   },
   "google_play:com.jimmywork.easykeep": {
     "price": "Free",
@@ -5394,48 +5275,12 @@
     ],
     "updated_at": "2026-12-04T02:01:15.394969+00:00"
   },
-  "google_play:com.artem.churylov.easywallet": {
-    "price": "Free",
-    "price_value": 0.0,
-    "currency": "USD",
-    "reviews": [
-      {
-        "rating": 5,
-        "text": "Нарешті знайшов щось, що не дратує з першої хвилини користування 😄 Все логічно, мінімалістично і без зайвого навантаження. Дуже зручно, що все під рукою, і не треба витрачати час на розбирання, як щось працює. Приємно користуватися, видно, що зроблено з думкою про людей.",
-        "date": "2025-07-03"
-      }
-    ],
-    "updated_at": "2026-12-04T02:01:17.695148+00:00"
-  },
   "google_play:com.ux_services.finapp": {
     "price": "Free",
     "price_value": 0.0,
     "currency": "USD",
     "reviews": [],
     "updated_at": "2026-12-04T02:01:20.124148+00:00"
-  },
-  "google_play:com.bloctech.expense.expensetracker": {
-    "price": "Free",
-    "price_value": 0.0,
-    "currency": "USD",
-    "reviews": [
-      {
-        "rating": 2,
-        "text": "There are no options for more categories icon. Date can't editable.",
-        "date": "2023-11-05"
-      },
-      {
-        "rating": 2,
-        "text": "Guest mode is not there to check the app... uninstalling",
-        "date": "2025-08-15"
-      },
-      {
-        "rating": 3,
-        "text": "Add sub category option",
-        "date": "2024-05-21"
-      }
-    ],
-    "updated_at": "2026-12-04T02:01:21.754306+00:00"
   },
   "google_play:com.finku": {
     "price": "Free",
@@ -5483,43 +5328,6 @@
     ],
     "updated_at": "2026-12-04T02:01:24.404091+00:00"
   },
-  "google_play:com.rellowteam.kakebo2": {
-    "price": "Free",
-    "price_value": 0.0,
-    "currency": "USD",
-    "reviews": [
-      {
-        "rating": 1,
-        "text": "Bad copycat",
-        "date": "2022-11-11"
-      },
-      {
-        "rating": 1,
-        "text": "Fake app not add money",
-        "date": "2023-06-07"
-      },
-      {
-        "rating": 1,
-        "text": "Account balance seen not correct please check",
-        "date": "2023-07-09"
-      }
-    ],
-    "updated_at": "2026-12-04T02:01:25.349139+00:00"
-  },
-  "google_play:ch.vatza.budget.neutral": {
-    "price": "Free",
-    "price_value": 0.0,
-    "currency": "USD",
-    "reviews": [],
-    "updated_at": "2026-12-04T02:01:27.710842+00:00"
-  },
-  "google_play:com.aistudio.haushaltsbuch.kixmpz": {
-    "price": "5.49 USD",
-    "price_value": 5.49,
-    "currency": "USD",
-    "reviews": [],
-    "updated_at": "2026-12-04T02:01:29.968979+00:00"
-  },
   "google_play:com.keepsoft.homebuh.lite": {
     "price": "Free",
     "price_value": 0.0,
@@ -5555,29 +5363,6 @@
       }
     ],
     "updated_at": "2026-12-04T02:01:33.445293+00:00"
-  },
-  "google_play:com.arzensoft.expensemanager": {
-    "price": "Free",
-    "price_value": 0.0,
-    "currency": "USD",
-    "reviews": [
-      {
-        "rating": 1,
-        "text": "Still didn't understand the usage of this app. Question # 1) should we add debit cards, credit card & bank details to manage our account..? Kindly revert back",
-        "date": "2018-12-18"
-      },
-      {
-        "rating": 1,
-        "text": "cant view previous month and you cant repeat transaction automatically frustrating. Also cant email support person",
-        "date": "2019-02-06"
-      },
-      {
-        "rating": 1,
-        "text": "it is nice app, but I cant see all my sub categoreis at once in statistics, only four of my expenses can be seen per total. So how can I see all my list of category expenses at once in the month",
-        "date": "2019-03-16"
-      }
-    ],
-    "updated_at": "2026-12-04T02:01:34.413598+00:00"
   },
   "google_play:money.vento.expense.tracker": {
     "price": "Free",
@@ -5713,18 +5498,367 @@
     "reviews": [],
     "updated_at": "2026-12-04T02:01:56.053010+00:00"
   },
-  "google_play:com.yo.dailybudget": {
-    "price": "Free",
-    "price_value": 0.0,
-    "currency": "USD",
-    "reviews": [],
-    "updated_at": "2026-12-04T02:02:07.904616+00:00"
-  },
   "google_play:com.collco.cashbook": {
     "price": "Free",
     "price_value": 0.0,
     "currency": "USD",
     "reviews": [],
     "updated_at": "2026-12-04T02:02:10.199673+00:00"
+  },
+  "google_play:com.cristianwdev.controlefinancasfacil": {
+    "price": "Free",
+    "price_value": 0.0,
+    "currency": "USD",
+    "reviews": [],
+    "updated_at": "2026-12-05T09:01:42.783884+00:00"
+  },
+  "google_play:com.financielle.mobile.app": {
+    "price": "Free",
+    "price_value": 0.0,
+    "currency": "USD",
+    "reviews": [
+      {
+        "rating": 1,
+        "text": "This advertises itself as being empowering for women and helping you budget but.....at a cost of course! None of the features that you see online (and make you want to download it) are accessible for free so they're making you pay to save money, go figure!",
+        "date": "2022-05-27"
+      },
+      {
+        "rating": 1,
+        "text": "It's clear that this is just another one of those companies who only have iOS devices and app developers. It's even more iOS like in this new update. Nothing about it has any android design language, no material you. Plus everything is behind a paywall anyways.",
+        "date": "2023-01-30"
+      },
+      {
+        "rating": 1,
+        "text": "I am.looking where to cancel my subscription , I can not find anywhere to do this I only wanted free trial, WHERE DO I CANCEL BEFORE I GET CHARGED PLEASE ??",
+        "date": "2023-03-29"
+      }
+    ],
+    "updated_at": "2026-12-05T09:01:43.762217+00:00"
+  },
+  "google_play:com.midni.midniapp": {
+    "price": "Free",
+    "price_value": 0.0,
+    "currency": "USD",
+    "reviews": [
+      {
+        "rating": 5,
+        "text": "Поки що враження дуже приємні від застосунку. Приємний інтерфейс, є інтеграція з Моно, бюджети, категорії/субкатегорії. Продукт розвивається.",
+        "date": "2026-07-22"
+      }
+    ],
+    "updated_at": "2026-12-05T09:01:46.009368+00:00"
+  },
+  "google_play:com.quicktools.myexpenses": {
+    "price": "Free",
+    "price_value": 0.0,
+    "currency": "USD",
+    "reviews": [
+      {
+        "rating": 4,
+        "text": "Should be possible change the currency",
+        "date": "2023-04-19"
+      },
+      {
+        "rating": 5,
+        "text": "nice",
+        "date": "2021-12-09"
+      },
+      {
+        "rating": 5,
+        "text": "Ótima ferramenta!!!",
+        "date": "2022-03-29"
+      }
+    ],
+    "updated_at": "2026-12-05T09:01:48.466266+00:00"
+  },
+  "google_play:com.dausthaan.moneymanager": {
+    "price": "Free",
+    "price_value": 0.0,
+    "currency": "USD",
+    "reviews": [
+      {
+        "rating": 3,
+        "text": "This app is great and exactly what I need. But there are few features it's missing: repeat transactions, ability to click on accounts and see all the transactions tied to that card in a month.i need to be able to set Cycle date for credit card",
+        "date": "2026-05-14"
+      },
+      {
+        "rating": 4,
+        "text": "Liked the easy interface of appand widget, but would like if there were templates for frequently repeated transaction or ability to duplicate an transaction easily.Instead of selecting category and subcategory it could be added in calculator type interface with default preset and just record the amount. Rest the app has various features which other apps don't which are great.",
+        "date": "2026-05-01"
+      },
+      {
+        "rating": 4,
+        "text": "Money Manager is good working with beautiful options. We expect more from you upcoming Bills option to be added for EB bills payment without failure bi-monthly. one thing the colour of the App is not up to the mark. if I go to the future request The App stopped working. I appreciate your work. give more and more updates.",
+        "date": "2026-07-13"
+      }
+    ],
+    "updated_at": "2026-12-05T09:01:50.384541+00:00"
+  },
+  "google_play:com.moneytrack.android": {
+    "price": "Free",
+    "price_value": 0.0,
+    "currency": "USD",
+    "reviews": [
+      {
+        "rating": 1,
+        "text": "no access denied by me. if i want to back up it shows storage permission required.i love this app when i back up copy the data it shows always storage permission request. I give permission already plz solve it",
+        "date": "2024-04-10"
+      },
+      {
+        "rating": 1,
+        "text": "after update, app is not opening and lost data as well",
+        "date": "2025-03-27"
+      },
+      {
+        "rating": 1,
+        "text": "Crashing After today Update (02/May/2025)",
+        "date": "2025-05-02"
+      }
+    ],
+    "updated_at": "2026-12-05T09:01:51.336375+00:00"
+  },
+  "google_play:com.finora.money.budget.tracker": {
+    "price": "Free",
+    "price_value": 0.0,
+    "currency": "USD",
+    "reviews": [
+      {
+        "rating": 1,
+        "text": "rubbish",
+        "date": "2026-08-14"
+      },
+      {
+        "rating": 1,
+        "text": "Wouldn't recommend. Ads every step - Add an expense: Ad. Add income: Ad. Create a budget: Ad. And after each step and ad, \"Rate the App\"......no thanks.",
+        "date": "2026-09-07"
+      },
+      {
+        "rating": 1,
+        "text": "it changed my entire homescreen yet after uninstalling it was the same, felt concerned about privacy violation as the app still kept opening from homescreen even after uninstalling",
+        "date": "2026-09-23"
+      }
+    ],
+    "updated_at": "2026-12-05T09:01:52.326105+00:00"
+  },
+  "google_play:app.pefi": {
+    "price": "Free",
+    "price_value": 0.0,
+    "currency": "USD",
+    "reviews": [
+      {
+        "rating": 1,
+        "text": "Gi Joe",
+        "date": "2025-09-30"
+      },
+      {
+        "rating": 1,
+        "text": "নাইস❤️❤️❤️",
+        "date": "2026-03-30"
+      },
+      {
+        "rating": 1,
+        "text": "wow",
+        "date": "2026-03-31"
+      }
+    ],
+    "updated_at": "2026-12-05T09:01:53.340563+00:00"
+  },
+  "google_play:com.SmartBudget.GoldFlyApps": {
+    "price": "Free",
+    "price_value": 0.0,
+    "currency": "USD",
+    "reviews": [
+      {
+        "rating": 1,
+        "text": "Looked good but Keeps crashing, so its useless. The issue is when you attempt to set up a bill that recurs weekly, you get app not responding.",
+        "date": "2023-12-04"
+      },
+      {
+        "rating": 1,
+        "text": "I was excited to use it, till I saw that the only currency they don't have is OMR and its very strange considering Omanj Rial is one of the strongest currencies",
+        "date": "2023-12-06"
+      },
+      {
+        "rating": 1,
+        "text": "always crashing",
+        "date": "2023-12-10"
+      }
+    ],
+    "updated_at": "2026-12-05T09:01:54.301266+00:00"
+  },
+  "google_play:org.tsafack.homeledger": {
+    "price": "Free",
+    "price_value": 0.0,
+    "currency": "USD",
+    "reviews": [
+      {
+        "rating": 5,
+        "text": "Awesome app for expense tracking, extremely well made",
+        "date": "2026-11-18"
+      },
+      {
+        "rating": 5,
+        "text": "very nice app. Simple yet has all options for more complex setup",
+        "date": "2026-11-26"
+      }
+    ],
+    "updated_at": "2026-12-05T09:01:56.657781+00:00"
+  },
+  "google_play:com.itoshonanapp.simplekakeibo": {
+    "price": "Free",
+    "price_value": 0.0,
+    "currency": "USD",
+    "reviews": [],
+    "updated_at": "2026-12-05T09:01:58.929022+00:00"
+  },
+  "google_play:jp.united.app.kanahei.money": {
+    "price": "Free",
+    "price_value": 0.0,
+    "currency": "USD",
+    "reviews": [
+      {
+        "rating": 1,
+        "text": "Rubbish",
+        "date": "2021-03-26"
+      },
+      {
+        "rating": 1,
+        "text": "This app is cute and Im so happy they include Malaysian Ringgit, I changed the currency but symbol still showed $ instead of MYR. I can ignore this but i think there's some issue, i want to enter 4.81, but it round the last digit to 4.80. Another amount that cannot be enter are 4.85 (become 4.84) and 4.89 (become 4.88), but other last digit are fine. Hope u guys fix this then i will fix my rating and reinstall.",
+        "date": "2021-03-29"
+      },
+      {
+        "rating": 1,
+        "text": "Useless app Nothing understand",
+        "date": "2021-04-19"
+      }
+    ],
+    "updated_at": "2026-12-05T09:02:00.328521+00:00"
+  },
+  "google_play:com.udoh.fukurokakeibo": {
+    "price": "Free",
+    "price_value": 0.0,
+    "currency": "USD",
+    "reviews": [],
+    "updated_at": "2026-12-05T09:02:02.559887+00:00"
+  },
+  "google_play:kr.moneyway.app": {
+    "price": "Free",
+    "price_value": 0.0,
+    "currency": "USD",
+    "reviews": [],
+    "updated_at": "2026-12-05T09:02:05.203720+00:00"
+  },
+  "google_play:cashbook.app.hs": {
+    "price": "Free",
+    "price_value": 0.0,
+    "currency": "USD",
+    "reviews": [
+      {
+        "rating": 1,
+        "text": "사용자 말고 개발자께 쓰는 리뷰. 자산에 테스트통장1 추가 후, 수입 10원을 넣고, 테스트통장1 이름을 테스트통장2로 변경했더니(변경/수정 둘다 각각 눌러봄) 내역에 테스트통장2로 수정되지 않고 1 그대로 유지되네요. 더욱 큰 문제점은, 수입 10원 삭제 후 10원 재입력을 했는데 자산에 테스트통장1 10원이 20원으로 변경되어있습니다. 자산에 들어가 테스트통장1을 눌러서 '내역' 을 확인해보면 수입 10원만 뜨는데 목록에는 20원이 뜨는 이상한 상황. 신뢰도가 떨어져 사용할 수 없는데, 이게 무슨 상황인가요? 이 테스트를 진행한 이유도, 어제 처음 이 가계부를 다운받고 1월 가계부를 다 적어놨는데 합산이 이상하게 뜨길래 여러번 확인 후 문제가 있음을 발견, 결국 초기화하고 테스트를 진행한 것입니다.",
+        "date": "2022-01-11"
+      },
+      {
+        "rating": 2,
+        "text": "How can i change my bank account?",
+        "date": "2020-04-12"
+      },
+      {
+        "rating": 2,
+        "text": "다른데서 문자오면 읽으려고 접근하던데 왜인가요",
+        "date": "2022-05-02"
+      }
+    ],
+    "updated_at": "2026-12-05T09:02:06.597401+00:00"
+  },
+  "google_play:kr.partime.expoapp": {
+    "price": "Free",
+    "price_value": 0.0,
+    "currency": "USD",
+    "reviews": [],
+    "updated_at": "2026-12-05T09:02:08.738094+00:00"
+  },
+  "google_play:com.madeuse.PersonalFinance": {
+    "price": "Free",
+    "price_value": 0.0,
+    "currency": "USD",
+    "reviews": [],
+    "updated_at": "2026-12-05T09:02:10.947038+00:00"
+  },
+  "google_play:com.feedlab.moneybook.pro": {
+    "price": "4.99 USD",
+    "price_value": 4.99,
+    "currency": "USD",
+    "reviews": [
+      {
+        "rating": 1,
+        "text": "Can't connect email with the app always showkng error",
+        "date": "2026-04-19"
+      }
+    ],
+    "updated_at": "2026-12-05T09:02:13.142016+00:00"
+  },
+  "app_store:6835855211": {
+    "price": "Free",
+    "price_value": 0.0,
+    "currency": "USD",
+    "reviews": [],
+    "updated_at": "2026-12-05T09:02:14.458802+00:00"
+  },
+  "app_store:6759871691": {
+    "price": "Free",
+    "price_value": 0.0,
+    "currency": "USD",
+    "reviews": [],
+    "updated_at": "2026-12-05T09:02:15.722105+00:00"
+  },
+  "app_store:1168960905": {
+    "price": "$2.99",
+    "price_value": 2.99,
+    "currency": "USD",
+    "reviews": [],
+    "updated_at": "2026-12-05T09:02:16.925161+00:00"
+  },
+  "app_store:1422523462": {
+    "price": "Free",
+    "price_value": 0.0,
+    "currency": "USD",
+    "reviews": [],
+    "updated_at": "2026-12-05T09:02:18.201333+00:00"
+  },
+  "app_store:6475314811": {
+    "price": "Free",
+    "price_value": 0.0,
+    "currency": "USD",
+    "reviews": [],
+    "updated_at": "2026-12-05T09:02:20.283856+00:00"
+  },
+  "app_store:6805067894": {
+    "price": "Free",
+    "price_value": 0.0,
+    "currency": "USD",
+    "reviews": [],
+    "updated_at": "2026-12-05T09:02:21.603234+00:00"
+  },
+  "app_store:6832227690": {
+    "price": "Free",
+    "price_value": 0.0,
+    "currency": "USD",
+    "reviews": [],
+    "updated_at": "2026-12-05T09:02:22.996823+00:00"
+  },
+  "app_store:6740517749": {
+    "price": "Free",
+    "price_value": 0.0,
+    "currency": "USD",
+    "reviews": [],
+    "updated_at": "2026-12-05T09:02:24.444842+00:00"
+  },
+  "app_store:6839097845": {
+    "price": "Free",
+    "price_value": 0.0,
+    "currency": "USD",
+    "reviews": [],
+    "updated_at": "2026-12-05T09:02:25.748621+00:00"
   }
 }
