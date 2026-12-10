@@ -1,2866 +1,2866 @@
 {
-  "generated_at": "2026-12-09T12:45:07.656585+00:00",
+  "generated_at": "2026-12-10T15:23:26.501592+00:00",
   "method": "current_discovered_apps_with_first_release_date",
   "history": [
     {
       "day": "2026-01-01",
       "platform": "google_play",
-      "count": 181
+      "count": 169
     },
     {
       "day": "2026-01-02",
       "platform": "google_play",
-      "count": 181
+      "count": 169
     },
     {
       "day": "2026-01-03",
       "platform": "google_play",
-      "count": 181
+      "count": 169
     },
     {
       "day": "2026-01-04",
       "platform": "google_play",
-      "count": 181
+      "count": 169
     },
     {
       "day": "2026-01-05",
+      "platform": "google_play",
+      "count": 169
+    },
+    {
+      "day": "2026-01-06",
+      "platform": "google_play",
+      "count": 169
+    },
+    {
+      "day": "2026-01-07",
+      "platform": "google_play",
+      "count": 169
+    },
+    {
+      "day": "2026-01-08",
+      "platform": "google_play",
+      "count": 169
+    },
+    {
+      "day": "2026-01-09",
+      "platform": "google_play",
+      "count": 169
+    },
+    {
+      "day": "2026-01-10",
+      "platform": "google_play",
+      "count": 169
+    },
+    {
+      "day": "2026-01-11",
+      "platform": "google_play",
+      "count": 169
+    },
+    {
+      "day": "2026-01-12",
+      "platform": "google_play",
+      "count": 169
+    },
+    {
+      "day": "2026-01-13",
+      "platform": "google_play",
+      "count": 169
+    },
+    {
+      "day": "2026-01-14",
+      "platform": "google_play",
+      "count": 169
+    },
+    {
+      "day": "2026-01-15",
+      "platform": "google_play",
+      "count": 169
+    },
+    {
+      "day": "2026-01-16",
+      "platform": "google_play",
+      "count": 169
+    },
+    {
+      "day": "2026-01-17",
+      "platform": "google_play",
+      "count": 169
+    },
+    {
+      "day": "2026-01-18",
+      "platform": "google_play",
+      "count": 169
+    },
+    {
+      "day": "2026-01-19",
+      "platform": "google_play",
+      "count": 169
+    },
+    {
+      "day": "2026-01-20",
+      "platform": "google_play",
+      "count": 170
+    },
+    {
+      "day": "2026-01-21",
+      "platform": "google_play",
+      "count": 170
+    },
+    {
+      "day": "2026-01-22",
+      "platform": "google_play",
+      "count": 170
+    },
+    {
+      "day": "2026-01-23",
+      "platform": "google_play",
+      "count": 171
+    },
+    {
+      "day": "2026-01-24",
+      "platform": "google_play",
+      "count": 171
+    },
+    {
+      "day": "2026-01-25",
+      "platform": "google_play",
+      "count": 171
+    },
+    {
+      "day": "2026-01-26",
+      "platform": "google_play",
+      "count": 172
+    },
+    {
+      "day": "2026-01-27",
+      "platform": "google_play",
+      "count": 172
+    },
+    {
+      "day": "2026-01-28",
+      "platform": "google_play",
+      "count": 172
+    },
+    {
+      "day": "2026-01-29",
+      "platform": "google_play",
+      "count": 172
+    },
+    {
+      "day": "2026-01-30",
+      "platform": "google_play",
+      "count": 172
+    },
+    {
+      "day": "2026-01-31",
+      "platform": "google_play",
+      "count": 172
+    },
+    {
+      "day": "2026-02-01",
+      "platform": "google_play",
+      "count": 172
+    },
+    {
+      "day": "2026-02-02",
+      "platform": "google_play",
+      "count": 172
+    },
+    {
+      "day": "2026-02-03",
+      "platform": "google_play",
+      "count": 172
+    },
+    {
+      "day": "2026-02-04",
+      "platform": "google_play",
+      "count": 172
+    },
+    {
+      "day": "2026-02-05",
+      "platform": "google_play",
+      "count": 173
+    },
+    {
+      "day": "2026-02-06",
+      "platform": "google_play",
+      "count": 174
+    },
+    {
+      "day": "2026-02-07",
+      "platform": "google_play",
+      "count": 174
+    },
+    {
+      "day": "2026-02-08",
+      "platform": "google_play",
+      "count": 174
+    },
+    {
+      "day": "2026-02-09",
+      "platform": "google_play",
+      "count": 175
+    },
+    {
+      "day": "2026-02-10",
+      "platform": "google_play",
+      "count": 176
+    },
+    {
+      "day": "2026-02-11",
+      "platform": "google_play",
+      "count": 177
+    },
+    {
+      "day": "2026-02-12",
+      "platform": "google_play",
+      "count": 177
+    },
+    {
+      "day": "2026-02-13",
+      "platform": "google_play",
+      "count": 177
+    },
+    {
+      "day": "2026-02-14",
+      "platform": "google_play",
+      "count": 177
+    },
+    {
+      "day": "2026-02-15",
+      "platform": "google_play",
+      "count": 177
+    },
+    {
+      "day": "2026-02-16",
+      "platform": "google_play",
+      "count": 178
+    },
+    {
+      "day": "2026-02-17",
+      "platform": "google_play",
+      "count": 178
+    },
+    {
+      "day": "2026-02-18",
+      "platform": "google_play",
+      "count": 178
+    },
+    {
+      "day": "2026-02-19",
+      "platform": "google_play",
+      "count": 178
+    },
+    {
+      "day": "2026-02-20",
+      "platform": "google_play",
+      "count": 178
+    },
+    {
+      "day": "2026-02-21",
+      "platform": "google_play",
+      "count": 178
+    },
+    {
+      "day": "2026-02-22",
+      "platform": "google_play",
+      "count": 179
+    },
+    {
+      "day": "2026-02-23",
+      "platform": "google_play",
+      "count": 179
+    },
+    {
+      "day": "2026-02-24",
+      "platform": "google_play",
+      "count": 179
+    },
+    {
+      "day": "2026-02-25",
+      "platform": "google_play",
+      "count": 179
+    },
+    {
+      "day": "2026-02-26",
+      "platform": "google_play",
+      "count": 179
+    },
+    {
+      "day": "2026-02-27",
+      "platform": "google_play",
+      "count": 179
+    },
+    {
+      "day": "2026-02-28",
+      "platform": "google_play",
+      "count": 179
+    },
+    {
+      "day": "2026-03-01",
+      "platform": "google_play",
+      "count": 180
+    },
+    {
+      "day": "2026-03-02",
+      "platform": "google_play",
+      "count": 181
+    },
+    {
+      "day": "2026-03-03",
+      "platform": "google_play",
+      "count": 181
+    },
+    {
+      "day": "2026-03-04",
+      "platform": "google_play",
+      "count": 181
+    },
+    {
+      "day": "2026-03-05",
       "platform": "google_play",
       "count": 182
     },
     {
-      "day": "2026-01-06",
+      "day": "2026-03-06",
       "platform": "google_play",
       "count": 183
     },
     {
-      "day": "2026-01-07",
+      "day": "2026-03-07",
       "platform": "google_play",
       "count": 183
     },
     {
-      "day": "2026-01-08",
+      "day": "2026-03-08",
       "platform": "google_play",
       "count": 183
     },
     {
-      "day": "2026-01-09",
+      "day": "2026-03-09",
       "platform": "google_play",
       "count": 183
     },
     {
-      "day": "2026-01-10",
+      "day": "2026-03-10",
       "platform": "google_play",
       "count": 183
     },
     {
-      "day": "2026-01-11",
-      "platform": "google_play",
-      "count": 183
-    },
-    {
-      "day": "2026-01-12",
-      "platform": "google_play",
-      "count": 183
-    },
-    {
-      "day": "2026-01-13",
-      "platform": "google_play",
-      "count": 183
-    },
-    {
-      "day": "2026-01-14",
-      "platform": "google_play",
-      "count": 183
-    },
-    {
-      "day": "2026-01-15",
-      "platform": "google_play",
-      "count": 183
-    },
-    {
-      "day": "2026-01-16",
-      "platform": "google_play",
-      "count": 183
-    },
-    {
-      "day": "2026-01-17",
-      "platform": "google_play",
-      "count": 183
-    },
-    {
-      "day": "2026-01-18",
-      "platform": "google_play",
-      "count": 183
-    },
-    {
-      "day": "2026-01-19",
-      "platform": "google_play",
-      "count": 183
-    },
-    {
-      "day": "2026-01-20",
+      "day": "2026-03-11",
       "platform": "google_play",
       "count": 184
     },
     {
-      "day": "2026-01-21",
-      "platform": "google_play",
-      "count": 184
-    },
-    {
-      "day": "2026-01-22",
-      "platform": "google_play",
-      "count": 184
-    },
-    {
-      "day": "2026-01-23",
+      "day": "2026-03-12",
       "platform": "google_play",
       "count": 185
     },
     {
-      "day": "2026-01-24",
-      "platform": "google_play",
-      "count": 185
-    },
-    {
-      "day": "2026-01-25",
-      "platform": "google_play",
-      "count": 185
-    },
-    {
-      "day": "2026-01-26",
+      "day": "2026-03-13",
       "platform": "google_play",
       "count": 186
     },
     {
-      "day": "2026-01-27",
+      "day": "2026-03-14",
       "platform": "google_play",
       "count": 186
     },
     {
-      "day": "2026-01-28",
+      "day": "2026-03-15",
       "platform": "google_play",
       "count": 186
     },
     {
-      "day": "2026-01-29",
+      "day": "2026-03-16",
       "platform": "google_play",
       "count": 186
     },
     {
-      "day": "2026-01-30",
-      "platform": "google_play",
-      "count": 186
-    },
-    {
-      "day": "2026-01-31",
-      "platform": "google_play",
-      "count": 186
-    },
-    {
-      "day": "2026-02-01",
-      "platform": "google_play",
-      "count": 186
-    },
-    {
-      "day": "2026-02-02",
-      "platform": "google_play",
-      "count": 186
-    },
-    {
-      "day": "2026-02-03",
-      "platform": "google_play",
-      "count": 186
-    },
-    {
-      "day": "2026-02-04",
-      "platform": "google_play",
-      "count": 186
-    },
-    {
-      "day": "2026-02-05",
+      "day": "2026-03-17",
       "platform": "google_play",
       "count": 187
     },
     {
-      "day": "2026-02-06",
+      "day": "2026-03-18",
+      "platform": "google_play",
+      "count": 187
+    },
+    {
+      "day": "2026-03-19",
       "platform": "google_play",
       "count": 188
     },
     {
-      "day": "2026-02-07",
+      "day": "2026-03-20",
       "platform": "google_play",
       "count": 188
     },
     {
-      "day": "2026-02-08",
+      "day": "2026-03-21",
       "platform": "google_play",
       "count": 188
     },
     {
-      "day": "2026-02-09",
+      "day": "2026-03-22",
       "platform": "google_play",
       "count": 188
     },
     {
-      "day": "2026-02-10",
+      "day": "2026-03-23",
+      "platform": "google_play",
+      "count": 188
+    },
+    {
+      "day": "2026-03-24",
+      "platform": "google_play",
+      "count": 188
+    },
+    {
+      "day": "2026-03-25",
+      "platform": "google_play",
+      "count": 188
+    },
+    {
+      "day": "2026-03-26",
+      "platform": "google_play",
+      "count": 188
+    },
+    {
+      "day": "2026-03-27",
+      "platform": "google_play",
+      "count": 188
+    },
+    {
+      "day": "2026-03-28",
+      "platform": "google_play",
+      "count": 188
+    },
+    {
+      "day": "2026-03-29",
       "platform": "google_play",
       "count": 189
     },
     {
-      "day": "2026-02-11",
+      "day": "2026-03-30",
+      "platform": "google_play",
+      "count": 189
+    },
+    {
+      "day": "2026-03-31",
       "platform": "google_play",
       "count": 190
     },
     {
-      "day": "2026-02-12",
+      "day": "2026-04-01",
       "platform": "google_play",
       "count": 190
     },
     {
-      "day": "2026-02-13",
+      "day": "2026-04-02",
       "platform": "google_play",
       "count": 190
     },
     {
-      "day": "2026-02-14",
+      "day": "2026-04-03",
       "platform": "google_play",
       "count": 190
     },
     {
-      "day": "2026-02-15",
+      "day": "2026-04-04",
       "platform": "google_play",
       "count": 190
     },
     {
-      "day": "2026-02-16",
+      "day": "2026-04-05",
+      "platform": "google_play",
+      "count": 190
+    },
+    {
+      "day": "2026-04-06",
+      "platform": "google_play",
+      "count": 190
+    },
+    {
+      "day": "2026-04-07",
+      "platform": "google_play",
+      "count": 190
+    },
+    {
+      "day": "2026-04-08",
+      "platform": "google_play",
+      "count": 190
+    },
+    {
+      "day": "2026-04-09",
+      "platform": "google_play",
+      "count": 190
+    },
+    {
+      "day": "2026-04-10",
+      "platform": "google_play",
+      "count": 190
+    },
+    {
+      "day": "2026-04-11",
+      "platform": "google_play",
+      "count": 190
+    },
+    {
+      "day": "2026-04-12",
+      "platform": "google_play",
+      "count": 190
+    },
+    {
+      "day": "2026-04-13",
       "platform": "google_play",
       "count": 191
     },
     {
-      "day": "2026-02-17",
+      "day": "2026-04-14",
       "platform": "google_play",
       "count": 191
     },
     {
-      "day": "2026-02-18",
+      "day": "2026-04-15",
       "platform": "google_play",
       "count": 191
     },
     {
-      "day": "2026-02-19",
+      "day": "2026-04-16",
       "platform": "google_play",
       "count": 191
     },
     {
-      "day": "2026-02-20",
-      "platform": "google_play",
-      "count": 191
-    },
-    {
-      "day": "2026-02-21",
-      "platform": "google_play",
-      "count": 191
-    },
-    {
-      "day": "2026-02-22",
+      "day": "2026-04-17",
       "platform": "google_play",
       "count": 192
     },
     {
-      "day": "2026-02-23",
-      "platform": "google_play",
-      "count": 192
-    },
-    {
-      "day": "2026-02-24",
-      "platform": "google_play",
-      "count": 192
-    },
-    {
-      "day": "2026-02-25",
-      "platform": "google_play",
-      "count": 192
-    },
-    {
-      "day": "2026-02-26",
-      "platform": "google_play",
-      "count": 192
-    },
-    {
-      "day": "2026-02-27",
-      "platform": "google_play",
-      "count": 192
-    },
-    {
-      "day": "2026-02-28",
-      "platform": "google_play",
-      "count": 192
-    },
-    {
-      "day": "2026-03-01",
-      "platform": "google_play",
-      "count": 192
-    },
-    {
-      "day": "2026-03-02",
+      "day": "2026-04-18",
       "platform": "google_play",
       "count": 193
     },
     {
-      "day": "2026-03-03",
+      "day": "2026-04-19",
       "platform": "google_play",
       "count": 193
     },
     {
-      "day": "2026-03-04",
+      "day": "2026-04-20",
       "platform": "google_play",
       "count": 193
     },
     {
-      "day": "2026-03-05",
+      "day": "2026-04-21",
+      "platform": "google_play",
+      "count": 193
+    },
+    {
+      "day": "2026-04-22",
+      "platform": "google_play",
+      "count": 193
+    },
+    {
+      "day": "2026-04-23",
       "platform": "google_play",
       "count": 194
     },
     {
-      "day": "2026-03-06",
+      "day": "2026-04-24",
+      "platform": "google_play",
+      "count": 194
+    },
+    {
+      "day": "2026-04-25",
+      "platform": "google_play",
+      "count": 194
+    },
+    {
+      "day": "2026-04-26",
       "platform": "google_play",
       "count": 195
     },
     {
-      "day": "2026-03-07",
+      "day": "2026-04-27",
       "platform": "google_play",
       "count": 195
     },
     {
-      "day": "2026-03-08",
+      "day": "2026-04-28",
       "platform": "google_play",
       "count": 195
     },
     {
-      "day": "2026-03-09",
-      "platform": "google_play",
-      "count": 195
-    },
-    {
-      "day": "2026-03-10",
-      "platform": "google_play",
-      "count": 195
-    },
-    {
-      "day": "2026-03-11",
+      "day": "2026-04-29",
       "platform": "google_play",
       "count": 196
     },
     {
-      "day": "2026-03-12",
+      "day": "2026-04-30",
       "platform": "google_play",
       "count": 196
     },
     {
-      "day": "2026-03-13",
+      "day": "2026-05-01",
+      "platform": "google_play",
+      "count": 196
+    },
+    {
+      "day": "2026-05-02",
       "platform": "google_play",
       "count": 197
     },
     {
-      "day": "2026-03-14",
+      "day": "2026-05-03",
       "platform": "google_play",
       "count": 197
     },
     {
-      "day": "2026-03-15",
-      "platform": "google_play",
-      "count": 197
-    },
-    {
-      "day": "2026-03-16",
-      "platform": "google_play",
-      "count": 197
-    },
-    {
-      "day": "2026-03-17",
-      "platform": "google_play",
-      "count": 197
-    },
-    {
-      "day": "2026-03-18",
-      "platform": "google_play",
-      "count": 197
-    },
-    {
-      "day": "2026-03-19",
-      "platform": "google_play",
-      "count": 198
-    },
-    {
-      "day": "2026-03-20",
-      "platform": "google_play",
-      "count": 198
-    },
-    {
-      "day": "2026-03-21",
-      "platform": "google_play",
-      "count": 198
-    },
-    {
-      "day": "2026-03-22",
-      "platform": "google_play",
-      "count": 198
-    },
-    {
-      "day": "2026-03-23",
-      "platform": "google_play",
-      "count": 198
-    },
-    {
-      "day": "2026-03-24",
-      "platform": "google_play",
-      "count": 198
-    },
-    {
-      "day": "2026-03-25",
-      "platform": "google_play",
-      "count": 198
-    },
-    {
-      "day": "2026-03-26",
-      "platform": "google_play",
-      "count": 198
-    },
-    {
-      "day": "2026-03-27",
-      "platform": "google_play",
-      "count": 198
-    },
-    {
-      "day": "2026-03-28",
-      "platform": "google_play",
-      "count": 198
-    },
-    {
-      "day": "2026-03-29",
+      "day": "2026-05-04",
       "platform": "google_play",
       "count": 199
     },
     {
-      "day": "2026-03-30",
+      "day": "2026-05-05",
       "platform": "google_play",
       "count": 199
     },
     {
-      "day": "2026-03-31",
+      "day": "2026-05-06",
       "platform": "google_play",
       "count": 199
     },
     {
-      "day": "2026-04-01",
+      "day": "2026-05-07",
       "platform": "google_play",
       "count": 199
     },
     {
-      "day": "2026-04-02",
-      "platform": "google_play",
-      "count": 199
-    },
-    {
-      "day": "2026-04-03",
-      "platform": "google_play",
-      "count": 199
-    },
-    {
-      "day": "2026-04-04",
-      "platform": "google_play",
-      "count": 199
-    },
-    {
-      "day": "2026-04-05",
-      "platform": "google_play",
-      "count": 199
-    },
-    {
-      "day": "2026-04-06",
-      "platform": "google_play",
-      "count": 199
-    },
-    {
-      "day": "2026-04-07",
-      "platform": "google_play",
-      "count": 199
-    },
-    {
-      "day": "2026-04-08",
-      "platform": "google_play",
-      "count": 199
-    },
-    {
-      "day": "2026-04-09",
-      "platform": "google_play",
-      "count": 199
-    },
-    {
-      "day": "2026-04-10",
-      "platform": "google_play",
-      "count": 199
-    },
-    {
-      "day": "2026-04-11",
-      "platform": "google_play",
-      "count": 199
-    },
-    {
-      "day": "2026-04-12",
-      "platform": "google_play",
-      "count": 199
-    },
-    {
-      "day": "2026-04-13",
-      "platform": "google_play",
-      "count": 200
-    },
-    {
-      "day": "2026-04-14",
-      "platform": "google_play",
-      "count": 200
-    },
-    {
-      "day": "2026-04-15",
-      "platform": "google_play",
-      "count": 200
-    },
-    {
-      "day": "2026-04-16",
-      "platform": "google_play",
-      "count": 200
-    },
-    {
-      "day": "2026-04-17",
+      "day": "2026-05-08",
       "platform": "google_play",
       "count": 201
     },
     {
-      "day": "2026-04-18",
-      "platform": "google_play",
-      "count": 202
-    },
-    {
-      "day": "2026-04-19",
-      "platform": "google_play",
-      "count": 202
-    },
-    {
-      "day": "2026-04-20",
-      "platform": "google_play",
-      "count": 202
-    },
-    {
-      "day": "2026-04-21",
-      "platform": "google_play",
-      "count": 202
-    },
-    {
-      "day": "2026-04-22",
-      "platform": "google_play",
-      "count": 202
-    },
-    {
-      "day": "2026-04-23",
-      "platform": "google_play",
-      "count": 203
-    },
-    {
-      "day": "2026-04-24",
-      "platform": "google_play",
-      "count": 203
-    },
-    {
-      "day": "2026-04-25",
-      "platform": "google_play",
-      "count": 203
-    },
-    {
-      "day": "2026-04-26",
-      "platform": "google_play",
-      "count": 204
-    },
-    {
-      "day": "2026-04-27",
-      "platform": "google_play",
-      "count": 204
-    },
-    {
-      "day": "2026-04-28",
-      "platform": "google_play",
-      "count": 204
-    },
-    {
-      "day": "2026-04-29",
-      "platform": "google_play",
-      "count": 205
-    },
-    {
-      "day": "2026-04-30",
-      "platform": "google_play",
-      "count": 205
-    },
-    {
-      "day": "2026-05-01",
-      "platform": "google_play",
-      "count": 205
-    },
-    {
-      "day": "2026-05-02",
-      "platform": "google_play",
-      "count": 206
-    },
-    {
-      "day": "2026-05-03",
-      "platform": "google_play",
-      "count": 206
-    },
-    {
-      "day": "2026-05-04",
-      "platform": "google_play",
-      "count": 208
-    },
-    {
-      "day": "2026-05-05",
-      "platform": "google_play",
-      "count": 208
-    },
-    {
-      "day": "2026-05-06",
-      "platform": "google_play",
-      "count": 208
-    },
-    {
-      "day": "2026-05-07",
-      "platform": "google_play",
-      "count": 208
-    },
-    {
-      "day": "2026-05-08",
-      "platform": "google_play",
-      "count": 210
-    },
-    {
       "day": "2026-05-09",
       "platform": "google_play",
-      "count": 210
+      "count": 201
     },
     {
       "day": "2026-05-10",
       "platform": "google_play",
-      "count": 211
+      "count": 201
     },
     {
       "day": "2026-05-11",
       "platform": "google_play",
-      "count": 211
+      "count": 201
     },
     {
       "day": "2026-05-12",
       "platform": "google_play",
-      "count": 211
+      "count": 201
     },
     {
       "day": "2026-05-13",
       "platform": "google_play",
-      "count": 211
+      "count": 201
     },
     {
       "day": "2026-05-14",
       "platform": "google_play",
-      "count": 212
+      "count": 202
     },
     {
       "day": "2026-05-15",
       "platform": "google_play",
-      "count": 212
+      "count": 202
     },
     {
       "day": "2026-05-16",
       "platform": "google_play",
-      "count": 213
+      "count": 203
     },
     {
       "day": "2026-05-17",
       "platform": "google_play",
-      "count": 213
+      "count": 203
     },
     {
       "day": "2026-05-18",
       "platform": "google_play",
-      "count": 213
+      "count": 203
     },
     {
       "day": "2026-05-19",
       "platform": "google_play",
-      "count": 213
+      "count": 203
     },
     {
       "day": "2026-05-20",
       "platform": "google_play",
-      "count": 213
+      "count": 203
     },
     {
       "day": "2026-05-21",
       "platform": "google_play",
-      "count": 213
+      "count": 203
     },
     {
       "day": "2026-05-22",
       "platform": "google_play",
-      "count": 213
+      "count": 203
     },
     {
       "day": "2026-05-23",
       "platform": "google_play",
-      "count": 214
+      "count": 204
     },
     {
       "day": "2026-05-24",
       "platform": "google_play",
-      "count": 214
+      "count": 204
     },
     {
       "day": "2026-05-25",
       "platform": "google_play",
-      "count": 214
+      "count": 204
     },
     {
       "day": "2026-05-26",
       "platform": "google_play",
-      "count": 214
+      "count": 204
     },
     {
       "day": "2026-05-27",
       "platform": "google_play",
-      "count": 214
+      "count": 204
     },
     {
       "day": "2026-05-28",
       "platform": "google_play",
-      "count": 215
+      "count": 204
     },
     {
       "day": "2026-05-29",
       "platform": "google_play",
-      "count": 215
+      "count": 204
     },
     {
       "day": "2026-05-30",
       "platform": "google_play",
-      "count": 215
+      "count": 204
     },
     {
       "day": "2026-05-31",
       "platform": "google_play",
-      "count": 215
+      "count": 204
     },
     {
       "day": "2026-06-01",
       "platform": "google_play",
-      "count": 215
+      "count": 204
     },
     {
       "day": "2026-06-02",
       "platform": "google_play",
-      "count": 215
+      "count": 204
     },
     {
       "day": "2026-06-03",
       "platform": "google_play",
-      "count": 215
+      "count": 204
     },
     {
       "day": "2026-06-04",
       "platform": "google_play",
-      "count": 215
+      "count": 204
     },
     {
       "day": "2026-06-05",
       "platform": "google_play",
-      "count": 215
+      "count": 204
     },
     {
       "day": "2026-06-06",
       "platform": "google_play",
-      "count": 216
+      "count": 205
     },
     {
       "day": "2026-06-07",
       "platform": "google_play",
-      "count": 216
+      "count": 205
     },
     {
       "day": "2026-06-08",
       "platform": "google_play",
-      "count": 216
+      "count": 205
     },
     {
       "day": "2026-06-09",
       "platform": "google_play",
-      "count": 216
+      "count": 205
     },
     {
       "day": "2026-06-10",
       "platform": "google_play",
-      "count": 216
+      "count": 205
     },
     {
       "day": "2026-06-11",
       "platform": "google_play",
-      "count": 216
+      "count": 205
     },
     {
       "day": "2026-06-12",
       "platform": "google_play",
-      "count": 217
+      "count": 206
     },
     {
       "day": "2026-06-13",
       "platform": "google_play",
-      "count": 217
+      "count": 206
     },
     {
       "day": "2026-06-14",
       "platform": "google_play",
-      "count": 218
+      "count": 207
     },
     {
       "day": "2026-06-15",
       "platform": "google_play",
-      "count": 218
+      "count": 207
     },
     {
       "day": "2026-06-16",
       "platform": "google_play",
-      "count": 218
+      "count": 207
     },
     {
       "day": "2026-06-17",
       "platform": "google_play",
-      "count": 218
+      "count": 207
     },
     {
       "day": "2026-06-18",
       "platform": "google_play",
-      "count": 218
+      "count": 207
     },
     {
       "day": "2026-06-19",
       "platform": "google_play",
-      "count": 218
+      "count": 207
     },
     {
       "day": "2026-06-20",
       "platform": "google_play",
-      "count": 218
+      "count": 207
     },
     {
       "day": "2026-06-21",
       "platform": "google_play",
-      "count": 218
+      "count": 207
     },
     {
       "day": "2026-06-22",
       "platform": "google_play",
-      "count": 218
+      "count": 207
     },
     {
       "day": "2026-06-23",
       "platform": "google_play",
-      "count": 218
+      "count": 207
     },
     {
       "day": "2026-06-24",
       "platform": "google_play",
-      "count": 218
+      "count": 207
     },
     {
       "day": "2026-06-25",
+      "platform": "google_play",
+      "count": 208
+    },
+    {
+      "day": "2026-06-26",
+      "platform": "google_play",
+      "count": 210
+    },
+    {
+      "day": "2026-06-27",
+      "platform": "google_play",
+      "count": 210
+    },
+    {
+      "day": "2026-06-28",
+      "platform": "google_play",
+      "count": 210
+    },
+    {
+      "day": "2026-06-29",
+      "platform": "google_play",
+      "count": 210
+    },
+    {
+      "day": "2026-06-30",
+      "platform": "google_play",
+      "count": 210
+    },
+    {
+      "day": "2026-07-01",
+      "platform": "google_play",
+      "count": 210
+    },
+    {
+      "day": "2026-07-02",
+      "platform": "google_play",
+      "count": 210
+    },
+    {
+      "day": "2026-07-03",
+      "platform": "google_play",
+      "count": 210
+    },
+    {
+      "day": "2026-07-04",
+      "platform": "google_play",
+      "count": 210
+    },
+    {
+      "day": "2026-07-05",
+      "platform": "google_play",
+      "count": 210
+    },
+    {
+      "day": "2026-07-06",
+      "platform": "google_play",
+      "count": 210
+    },
+    {
+      "day": "2026-07-07",
+      "platform": "google_play",
+      "count": 210
+    },
+    {
+      "day": "2026-07-08",
+      "platform": "google_play",
+      "count": 210
+    },
+    {
+      "day": "2026-07-09",
+      "platform": "google_play",
+      "count": 210
+    },
+    {
+      "day": "2026-07-10",
+      "platform": "google_play",
+      "count": 211
+    },
+    {
+      "day": "2026-07-11",
+      "platform": "google_play",
+      "count": 211
+    },
+    {
+      "day": "2026-07-12",
+      "platform": "google_play",
+      "count": 212
+    },
+    {
+      "day": "2026-07-13",
+      "platform": "google_play",
+      "count": 212
+    },
+    {
+      "day": "2026-07-14",
+      "platform": "google_play",
+      "count": 212
+    },
+    {
+      "day": "2026-07-15",
+      "platform": "google_play",
+      "count": 212
+    },
+    {
+      "day": "2026-07-16",
+      "platform": "google_play",
+      "count": 212
+    },
+    {
+      "day": "2026-07-17",
+      "platform": "google_play",
+      "count": 212
+    },
+    {
+      "day": "2026-07-18",
+      "platform": "google_play",
+      "count": 212
+    },
+    {
+      "day": "2026-07-19",
+      "platform": "google_play",
+      "count": 212
+    },
+    {
+      "day": "2026-07-20",
+      "platform": "google_play",
+      "count": 213
+    },
+    {
+      "day": "2026-07-21",
+      "platform": "google_play",
+      "count": 213
+    },
+    {
+      "day": "2026-07-22",
+      "platform": "google_play",
+      "count": 213
+    },
+    {
+      "day": "2026-07-23",
+      "platform": "google_play",
+      "count": 213
+    },
+    {
+      "day": "2026-07-24",
+      "platform": "google_play",
+      "count": 213
+    },
+    {
+      "day": "2026-07-25",
+      "platform": "google_play",
+      "count": 213
+    },
+    {
+      "day": "2026-07-26",
+      "platform": "google_play",
+      "count": 213
+    },
+    {
+      "day": "2026-07-27",
+      "platform": "google_play",
+      "count": 213
+    },
+    {
+      "day": "2026-07-28",
+      "platform": "google_play",
+      "count": 213
+    },
+    {
+      "day": "2026-07-29",
+      "platform": "google_play",
+      "count": 213
+    },
+    {
+      "day": "2026-07-30",
+      "platform": "google_play",
+      "count": 214
+    },
+    {
+      "day": "2026-07-31",
+      "platform": "google_play",
+      "count": 214
+    },
+    {
+      "day": "2026-08-01",
+      "platform": "google_play",
+      "count": 214
+    },
+    {
+      "day": "2026-08-02",
+      "platform": "google_play",
+      "count": 214
+    },
+    {
+      "day": "2026-08-03",
+      "platform": "google_play",
+      "count": 214
+    },
+    {
+      "day": "2026-08-04",
+      "platform": "google_play",
+      "count": 214
+    },
+    {
+      "day": "2026-08-05",
+      "platform": "google_play",
+      "count": 214
+    },
+    {
+      "day": "2026-08-06",
+      "platform": "google_play",
+      "count": 214
+    },
+    {
+      "day": "2026-08-07",
+      "platform": "google_play",
+      "count": 214
+    },
+    {
+      "day": "2026-08-08",
+      "platform": "google_play",
+      "count": 214
+    },
+    {
+      "day": "2026-08-09",
+      "platform": "google_play",
+      "count": 215
+    },
+    {
+      "day": "2026-08-10",
+      "platform": "google_play",
+      "count": 216
+    },
+    {
+      "day": "2026-08-11",
+      "platform": "google_play",
+      "count": 216
+    },
+    {
+      "day": "2026-08-12",
+      "platform": "google_play",
+      "count": 216
+    },
+    {
+      "day": "2026-08-13",
+      "platform": "google_play",
+      "count": 216
+    },
+    {
+      "day": "2026-08-14",
+      "platform": "google_play",
+      "count": 216
+    },
+    {
+      "day": "2026-08-15",
+      "platform": "google_play",
+      "count": 216
+    },
+    {
+      "day": "2026-08-16",
+      "platform": "google_play",
+      "count": 216
+    },
+    {
+      "day": "2026-08-17",
+      "platform": "google_play",
+      "count": 216
+    },
+    {
+      "day": "2026-08-18",
+      "platform": "google_play",
+      "count": 216
+    },
+    {
+      "day": "2026-08-19",
+      "platform": "google_play",
+      "count": 216
+    },
+    {
+      "day": "2026-08-20",
+      "platform": "google_play",
+      "count": 216
+    },
+    {
+      "day": "2026-08-21",
+      "platform": "google_play",
+      "count": 216
+    },
+    {
+      "day": "2026-08-22",
+      "platform": "google_play",
+      "count": 216
+    },
+    {
+      "day": "2026-08-23",
+      "platform": "google_play",
+      "count": 216
+    },
+    {
+      "day": "2026-08-24",
+      "platform": "google_play",
+      "count": 217
+    },
+    {
+      "day": "2026-08-25",
+      "platform": "google_play",
+      "count": 217
+    },
+    {
+      "day": "2026-08-26",
+      "platform": "google_play",
+      "count": 217
+    },
+    {
+      "day": "2026-08-27",
+      "platform": "google_play",
+      "count": 217
+    },
+    {
+      "day": "2026-08-28",
+      "platform": "google_play",
+      "count": 217
+    },
+    {
+      "day": "2026-08-29",
+      "platform": "google_play",
+      "count": 217
+    },
+    {
+      "day": "2026-08-30",
+      "platform": "google_play",
+      "count": 217
+    },
+    {
+      "day": "2026-08-31",
+      "platform": "google_play",
+      "count": 217
+    },
+    {
+      "day": "2026-09-01",
+      "platform": "google_play",
+      "count": 217
+    },
+    {
+      "day": "2026-09-02",
+      "platform": "google_play",
+      "count": 217
+    },
+    {
+      "day": "2026-09-03",
+      "platform": "google_play",
+      "count": 217
+    },
+    {
+      "day": "2026-09-04",
+      "platform": "google_play",
+      "count": 217
+    },
+    {
+      "day": "2026-09-05",
+      "platform": "google_play",
+      "count": 217
+    },
+    {
+      "day": "2026-09-06",
+      "platform": "google_play",
+      "count": 217
+    },
+    {
+      "day": "2026-09-07",
+      "platform": "google_play",
+      "count": 217
+    },
+    {
+      "day": "2026-09-08",
+      "platform": "google_play",
+      "count": 217
+    },
+    {
+      "day": "2026-09-09",
+      "platform": "google_play",
+      "count": 217
+    },
+    {
+      "day": "2026-09-10",
+      "platform": "google_play",
+      "count": 217
+    },
+    {
+      "day": "2026-09-11",
+      "platform": "google_play",
+      "count": 217
+    },
+    {
+      "day": "2026-09-12",
+      "platform": "google_play",
+      "count": 217
+    },
+    {
+      "day": "2026-09-13",
+      "platform": "google_play",
+      "count": 217
+    },
+    {
+      "day": "2026-09-14",
+      "platform": "google_play",
+      "count": 217
+    },
+    {
+      "day": "2026-09-15",
+      "platform": "google_play",
+      "count": 217
+    },
+    {
+      "day": "2026-09-16",
       "platform": "google_play",
       "count": 219
     },
     {
-      "day": "2026-06-26",
-      "platform": "google_play",
-      "count": 221
-    },
-    {
-      "day": "2026-06-27",
-      "platform": "google_play",
-      "count": 221
-    },
-    {
-      "day": "2026-06-28",
-      "platform": "google_play",
-      "count": 221
-    },
-    {
-      "day": "2026-06-29",
-      "platform": "google_play",
-      "count": 221
-    },
-    {
-      "day": "2026-06-30",
-      "platform": "google_play",
-      "count": 221
-    },
-    {
-      "day": "2026-07-01",
-      "platform": "google_play",
-      "count": 221
-    },
-    {
-      "day": "2026-07-02",
-      "platform": "google_play",
-      "count": 221
-    },
-    {
-      "day": "2026-07-03",
-      "platform": "google_play",
-      "count": 221
-    },
-    {
-      "day": "2026-07-04",
-      "platform": "google_play",
-      "count": 221
-    },
-    {
-      "day": "2026-07-05",
-      "platform": "google_play",
-      "count": 221
-    },
-    {
-      "day": "2026-07-06",
-      "platform": "google_play",
-      "count": 221
-    },
-    {
-      "day": "2026-07-07",
-      "platform": "google_play",
-      "count": 221
-    },
-    {
-      "day": "2026-07-08",
-      "platform": "google_play",
-      "count": 221
-    },
-    {
-      "day": "2026-07-09",
-      "platform": "google_play",
-      "count": 222
-    },
-    {
-      "day": "2026-07-10",
-      "platform": "google_play",
-      "count": 223
-    },
-    {
-      "day": "2026-07-11",
-      "platform": "google_play",
-      "count": 223
-    },
-    {
-      "day": "2026-07-12",
-      "platform": "google_play",
-      "count": 224
-    },
-    {
-      "day": "2026-07-13",
-      "platform": "google_play",
-      "count": 224
-    },
-    {
-      "day": "2026-07-14",
-      "platform": "google_play",
-      "count": 224
-    },
-    {
-      "day": "2026-07-15",
-      "platform": "google_play",
-      "count": 224
-    },
-    {
-      "day": "2026-07-16",
-      "platform": "google_play",
-      "count": 224
-    },
-    {
-      "day": "2026-07-17",
-      "platform": "google_play",
-      "count": 224
-    },
-    {
-      "day": "2026-07-18",
-      "platform": "google_play",
-      "count": 224
-    },
-    {
-      "day": "2026-07-19",
-      "platform": "google_play",
-      "count": 224
-    },
-    {
-      "day": "2026-07-20",
-      "platform": "google_play",
-      "count": 225
-    },
-    {
-      "day": "2026-07-21",
-      "platform": "google_play",
-      "count": 225
-    },
-    {
-      "day": "2026-07-22",
-      "platform": "google_play",
-      "count": 225
-    },
-    {
-      "day": "2026-07-23",
-      "platform": "google_play",
-      "count": 225
-    },
-    {
-      "day": "2026-07-24",
-      "platform": "google_play",
-      "count": 225
-    },
-    {
-      "day": "2026-07-25",
-      "platform": "google_play",
-      "count": 225
-    },
-    {
-      "day": "2026-07-26",
-      "platform": "google_play",
-      "count": 225
-    },
-    {
-      "day": "2026-07-27",
-      "platform": "google_play",
-      "count": 225
-    },
-    {
-      "day": "2026-07-28",
-      "platform": "google_play",
-      "count": 225
-    },
-    {
-      "day": "2026-07-29",
-      "platform": "google_play",
-      "count": 225
-    },
-    {
-      "day": "2026-07-30",
-      "platform": "google_play",
-      "count": 226
-    },
-    {
-      "day": "2026-07-31",
-      "platform": "google_play",
-      "count": 226
-    },
-    {
-      "day": "2026-08-01",
-      "platform": "google_play",
-      "count": 226
-    },
-    {
-      "day": "2026-08-02",
-      "platform": "google_play",
-      "count": 226
-    },
-    {
-      "day": "2026-08-03",
-      "platform": "google_play",
-      "count": 226
-    },
-    {
-      "day": "2026-08-04",
-      "platform": "google_play",
-      "count": 226
-    },
-    {
-      "day": "2026-08-05",
-      "platform": "google_play",
-      "count": 226
-    },
-    {
-      "day": "2026-08-06",
-      "platform": "google_play",
-      "count": 226
-    },
-    {
-      "day": "2026-08-07",
-      "platform": "google_play",
-      "count": 226
-    },
-    {
-      "day": "2026-08-08",
-      "platform": "google_play",
-      "count": 226
-    },
-    {
-      "day": "2026-08-09",
-      "platform": "google_play",
-      "count": 227
-    },
-    {
-      "day": "2026-08-10",
-      "platform": "google_play",
-      "count": 228
-    },
-    {
-      "day": "2026-08-11",
-      "platform": "google_play",
-      "count": 228
-    },
-    {
-      "day": "2026-08-12",
-      "platform": "google_play",
-      "count": 228
-    },
-    {
-      "day": "2026-08-13",
-      "platform": "google_play",
-      "count": 228
-    },
-    {
-      "day": "2026-08-14",
-      "platform": "google_play",
-      "count": 228
-    },
-    {
-      "day": "2026-08-15",
-      "platform": "google_play",
-      "count": 228
-    },
-    {
-      "day": "2026-08-16",
-      "platform": "google_play",
-      "count": 228
-    },
-    {
-      "day": "2026-08-17",
-      "platform": "google_play",
-      "count": 228
-    },
-    {
-      "day": "2026-08-18",
-      "platform": "google_play",
-      "count": 228
-    },
-    {
-      "day": "2026-08-19",
-      "platform": "google_play",
-      "count": 228
-    },
-    {
-      "day": "2026-08-20",
-      "platform": "google_play",
-      "count": 228
-    },
-    {
-      "day": "2026-08-21",
-      "platform": "google_play",
-      "count": 228
-    },
-    {
-      "day": "2026-08-22",
-      "platform": "google_play",
-      "count": 228
-    },
-    {
-      "day": "2026-08-23",
-      "platform": "google_play",
-      "count": 228
-    },
-    {
-      "day": "2026-08-24",
-      "platform": "google_play",
-      "count": 229
-    },
-    {
-      "day": "2026-08-25",
-      "platform": "google_play",
-      "count": 229
-    },
-    {
-      "day": "2026-08-26",
-      "platform": "google_play",
-      "count": 229
-    },
-    {
-      "day": "2026-08-27",
-      "platform": "google_play",
-      "count": 229
-    },
-    {
-      "day": "2026-08-28",
-      "platform": "google_play",
-      "count": 229
-    },
-    {
-      "day": "2026-08-29",
-      "platform": "google_play",
-      "count": 229
-    },
-    {
-      "day": "2026-08-30",
-      "platform": "google_play",
-      "count": 229
-    },
-    {
-      "day": "2026-08-31",
-      "platform": "google_play",
-      "count": 229
-    },
-    {
-      "day": "2026-09-01",
-      "platform": "google_play",
-      "count": 229
-    },
-    {
-      "day": "2026-09-02",
-      "platform": "google_play",
-      "count": 229
-    },
-    {
-      "day": "2026-09-03",
-      "platform": "google_play",
-      "count": 229
-    },
-    {
-      "day": "2026-09-04",
-      "platform": "google_play",
-      "count": 229
-    },
-    {
-      "day": "2026-09-05",
-      "platform": "google_play",
-      "count": 229
-    },
-    {
-      "day": "2026-09-06",
-      "platform": "google_play",
-      "count": 229
-    },
-    {
-      "day": "2026-09-07",
-      "platform": "google_play",
-      "count": 229
-    },
-    {
-      "day": "2026-09-08",
-      "platform": "google_play",
-      "count": 229
-    },
-    {
-      "day": "2026-09-09",
-      "platform": "google_play",
-      "count": 229
-    },
-    {
-      "day": "2026-09-10",
-      "platform": "google_play",
-      "count": 229
-    },
-    {
-      "day": "2026-09-11",
-      "platform": "google_play",
-      "count": 229
-    },
-    {
-      "day": "2026-09-12",
-      "platform": "google_play",
-      "count": 229
-    },
-    {
-      "day": "2026-09-13",
-      "platform": "google_play",
-      "count": 229
-    },
-    {
-      "day": "2026-09-14",
-      "platform": "google_play",
-      "count": 229
-    },
-    {
-      "day": "2026-09-15",
-      "platform": "google_play",
-      "count": 229
-    },
-    {
-      "day": "2026-09-16",
-      "platform": "google_play",
-      "count": 231
-    },
-    {
       "day": "2026-09-17",
       "platform": "google_play",
-      "count": 231
+      "count": 219
     },
     {
       "day": "2026-09-18",
       "platform": "google_play",
-      "count": 231
+      "count": 219
     },
     {
       "day": "2026-09-19",
       "platform": "google_play",
-      "count": 231
+      "count": 219
     },
     {
       "day": "2026-09-20",
       "platform": "google_play",
-      "count": 231
+      "count": 219
     },
     {
       "day": "2026-09-21",
       "platform": "google_play",
-      "count": 231
+      "count": 219
     },
     {
       "day": "2026-09-22",
       "platform": "google_play",
-      "count": 231
+      "count": 219
     },
     {
       "day": "2026-09-23",
       "platform": "google_play",
-      "count": 231
+      "count": 219
     },
     {
       "day": "2026-09-24",
       "platform": "google_play",
-      "count": 231
+      "count": 219
     },
     {
       "day": "2026-09-25",
       "platform": "google_play",
-      "count": 231
+      "count": 219
     },
     {
       "day": "2026-09-26",
       "platform": "google_play",
-      "count": 231
+      "count": 219
     },
     {
       "day": "2026-09-27",
       "platform": "google_play",
-      "count": 231
+      "count": 219
     },
     {
       "day": "2026-09-28",
       "platform": "google_play",
-      "count": 231
+      "count": 219
     },
     {
       "day": "2026-09-29",
       "platform": "google_play",
-      "count": 231
+      "count": 219
     },
     {
       "day": "2026-09-30",
       "platform": "google_play",
-      "count": 231
+      "count": 219
     },
     {
       "day": "2026-10-01",
       "platform": "google_play",
-      "count": 231
+      "count": 219
     },
     {
       "day": "2026-10-02",
       "platform": "google_play",
-      "count": 231
+      "count": 219
     },
     {
       "day": "2026-10-03",
       "platform": "google_play",
-      "count": 231
+      "count": 219
     },
     {
       "day": "2026-10-04",
       "platform": "google_play",
-      "count": 231
+      "count": 219
     },
     {
       "day": "2026-10-05",
       "platform": "google_play",
-      "count": 231
+      "count": 219
     },
     {
       "day": "2026-10-06",
       "platform": "google_play",
-      "count": 231
+      "count": 219
     },
     {
       "day": "2026-10-07",
       "platform": "google_play",
-      "count": 231
+      "count": 219
     },
     {
       "day": "2026-10-08",
       "platform": "google_play",
-      "count": 231
+      "count": 219
     },
     {
       "day": "2026-10-09",
       "platform": "google_play",
-      "count": 231
+      "count": 219
     },
     {
       "day": "2026-10-10",
       "platform": "google_play",
-      "count": 232
+      "count": 220
     },
     {
       "day": "2026-10-11",
       "platform": "google_play",
-      "count": 232
+      "count": 220
     },
     {
       "day": "2026-10-12",
       "platform": "google_play",
-      "count": 232
+      "count": 220
     },
     {
       "day": "2026-01-01",
       "platform": "app_store",
-      "count": 1231
+      "count": 1259
     },
     {
       "day": "2026-01-02",
       "platform": "app_store",
-      "count": 1232
+      "count": 1260
     },
     {
       "day": "2026-01-03",
       "platform": "app_store",
-      "count": 1232
+      "count": 1260
     },
     {
       "day": "2026-01-04",
       "platform": "app_store",
-      "count": 1233
+      "count": 1260
     },
     {
       "day": "2026-01-05",
       "platform": "app_store",
-      "count": 1237
+      "count": 1264
     },
     {
       "day": "2026-01-06",
       "platform": "app_store",
-      "count": 1240
+      "count": 1268
     },
     {
       "day": "2026-01-07",
       "platform": "app_store",
-      "count": 1245
+      "count": 1273
     },
     {
       "day": "2026-01-08",
       "platform": "app_store",
-      "count": 1250
+      "count": 1277
     },
     {
       "day": "2026-01-09",
       "platform": "app_store",
-      "count": 1255
+      "count": 1281
     },
     {
       "day": "2026-01-10",
       "platform": "app_store",
-      "count": 1255
+      "count": 1282
     },
     {
       "day": "2026-01-11",
       "platform": "app_store",
-      "count": 1260
+      "count": 1287
     },
     {
       "day": "2026-01-12",
       "platform": "app_store",
-      "count": 1262
+      "count": 1290
     },
     {
       "day": "2026-01-13",
       "platform": "app_store",
-      "count": 1268
+      "count": 1297
     },
     {
       "day": "2026-01-14",
       "platform": "app_store",
-      "count": 1272
+      "count": 1301
     },
     {
       "day": "2026-01-15",
       "platform": "app_store",
-      "count": 1274
+      "count": 1303
     },
     {
       "day": "2026-01-16",
       "platform": "app_store",
-      "count": 1276
+      "count": 1304
     },
     {
       "day": "2026-01-17",
       "platform": "app_store",
-      "count": 1277
+      "count": 1305
     },
     {
       "day": "2026-01-18",
       "platform": "app_store",
-      "count": 1278
+      "count": 1306
     },
     {
       "day": "2026-01-19",
       "platform": "app_store",
-      "count": 1281
+      "count": 1310
     },
     {
       "day": "2026-01-20",
       "platform": "app_store",
-      "count": 1284
+      "count": 1313
     },
     {
       "day": "2026-01-21",
       "platform": "app_store",
-      "count": 1289
+      "count": 1318
     },
     {
       "day": "2026-01-22",
       "platform": "app_store",
-      "count": 1291
+      "count": 1320
     },
     {
       "day": "2026-01-23",
       "platform": "app_store",
-      "count": 1294
+      "count": 1323
     },
     {
       "day": "2026-01-24",
       "platform": "app_store",
-      "count": 1295
+      "count": 1324
     },
     {
       "day": "2026-01-25",
       "platform": "app_store",
-      "count": 1296
+      "count": 1325
     },
     {
       "day": "2026-01-26",
       "platform": "app_store",
-      "count": 1300
+      "count": 1329
     },
     {
       "day": "2026-01-27",
       "platform": "app_store",
-      "count": 1302
+      "count": 1331
     },
     {
       "day": "2026-01-28",
       "platform": "app_store",
-      "count": 1305
+      "count": 1334
     },
     {
       "day": "2026-01-29",
       "platform": "app_store",
-      "count": 1310
+      "count": 1339
     },
     {
       "day": "2026-01-30",
       "platform": "app_store",
-      "count": 1312
+      "count": 1341
     },
     {
       "day": "2026-01-31",
       "platform": "app_store",
-      "count": 1312
+      "count": 1341
     },
     {
       "day": "2026-02-01",
       "platform": "app_store",
-      "count": 1313
+      "count": 1342
     },
     {
       "day": "2026-02-02",
       "platform": "app_store",
-      "count": 1316
+      "count": 1345
     },
     {
       "day": "2026-02-03",
       "platform": "app_store",
-      "count": 1321
+      "count": 1351
     },
     {
       "day": "2026-02-04",
       "platform": "app_store",
-      "count": 1325
+      "count": 1355
     },
     {
       "day": "2026-02-05",
       "platform": "app_store",
-      "count": 1327
+      "count": 1357
     },
     {
       "day": "2026-02-06",
       "platform": "app_store",
-      "count": 1329
+      "count": 1358
     },
     {
       "day": "2026-02-07",
       "platform": "app_store",
-      "count": 1331
+      "count": 1360
     },
     {
       "day": "2026-02-08",
       "platform": "app_store",
-      "count": 1332
+      "count": 1361
     },
     {
       "day": "2026-02-09",
       "platform": "app_store",
-      "count": 1332
+      "count": 1361
     },
     {
       "day": "2026-02-10",
       "platform": "app_store",
-      "count": 1335
+      "count": 1364
     },
     {
       "day": "2026-02-11",
       "platform": "app_store",
-      "count": 1339
+      "count": 1367
     },
     {
       "day": "2026-02-12",
       "platform": "app_store",
-      "count": 1344
+      "count": 1372
     },
     {
       "day": "2026-02-13",
       "platform": "app_store",
-      "count": 1346
+      "count": 1374
     },
     {
       "day": "2026-02-14",
       "platform": "app_store",
-      "count": 1347
+      "count": 1375
     },
     {
       "day": "2026-02-15",
       "platform": "app_store",
-      "count": 1348
+      "count": 1376
     },
     {
       "day": "2026-02-16",
       "platform": "app_store",
-      "count": 1351
+      "count": 1380
     },
     {
       "day": "2026-02-17",
       "platform": "app_store",
-      "count": 1354
+      "count": 1384
     },
     {
       "day": "2026-02-18",
       "platform": "app_store",
-      "count": 1355
+      "count": 1385
     },
     {
       "day": "2026-02-19",
       "platform": "app_store",
-      "count": 1360
+      "count": 1390
     },
     {
       "day": "2026-02-20",
       "platform": "app_store",
-      "count": 1361
+      "count": 1391
     },
     {
       "day": "2026-02-21",
       "platform": "app_store",
-      "count": 1363
+      "count": 1393
     },
     {
       "day": "2026-02-22",
       "platform": "app_store",
-      "count": 1363
+      "count": 1393
     },
     {
       "day": "2026-02-23",
       "platform": "app_store",
-      "count": 1369
+      "count": 1397
     },
     {
       "day": "2026-02-24",
       "platform": "app_store",
-      "count": 1372
+      "count": 1400
     },
     {
       "day": "2026-02-25",
       "platform": "app_store",
-      "count": 1376
+      "count": 1403
     },
     {
       "day": "2026-02-26",
       "platform": "app_store",
-      "count": 1381
+      "count": 1408
     },
     {
       "day": "2026-02-27",
       "platform": "app_store",
-      "count": 1382
+      "count": 1409
     },
     {
       "day": "2026-02-28",
       "platform": "app_store",
-      "count": 1385
+      "count": 1411
     },
     {
       "day": "2026-03-01",
       "platform": "app_store",
-      "count": 1386
+      "count": 1412
     },
     {
       "day": "2026-03-02",
       "platform": "app_store",
-      "count": 1386
+      "count": 1412
     },
     {
       "day": "2026-03-03",
       "platform": "app_store",
-      "count": 1391
+      "count": 1417
     },
     {
       "day": "2026-03-04",
       "platform": "app_store",
-      "count": 1393
+      "count": 1419
     },
     {
       "day": "2026-03-05",
       "platform": "app_store",
-      "count": 1399
+      "count": 1424
     },
     {
       "day": "2026-03-06",
       "platform": "app_store",
-      "count": 1403
+      "count": 1428
     },
     {
       "day": "2026-03-07",
       "platform": "app_store",
-      "count": 1405
+      "count": 1430
     },
     {
       "day": "2026-03-08",
       "platform": "app_store",
-      "count": 1406
+      "count": 1431
     },
     {
       "day": "2026-03-09",
       "platform": "app_store",
-      "count": 1412
+      "count": 1437
     },
     {
       "day": "2026-03-10",
       "platform": "app_store",
-      "count": 1421
+      "count": 1444
     },
     {
       "day": "2026-03-11",
       "platform": "app_store",
-      "count": 1426
+      "count": 1448
     },
     {
       "day": "2026-03-12",
       "platform": "app_store",
-      "count": 1430
+      "count": 1453
     },
     {
       "day": "2026-03-13",
       "platform": "app_store",
-      "count": 1437
+      "count": 1460
     },
     {
       "day": "2026-03-14",
       "platform": "app_store",
-      "count": 1440
+      "count": 1462
     },
     {
       "day": "2026-03-15",
       "platform": "app_store",
-      "count": 1441
+      "count": 1463
     },
     {
       "day": "2026-03-16",
       "platform": "app_store",
-      "count": 1445
+      "count": 1465
     },
     {
       "day": "2026-03-17",
       "platform": "app_store",
-      "count": 1449
+      "count": 1467
     },
     {
       "day": "2026-03-18",
       "platform": "app_store",
-      "count": 1455
+      "count": 1473
     },
     {
       "day": "2026-03-19",
       "platform": "app_store",
-      "count": 1456
+      "count": 1475
     },
     {
       "day": "2026-03-20",
       "platform": "app_store",
-      "count": 1463
+      "count": 1480
     },
     {
       "day": "2026-03-21",
       "platform": "app_store",
-      "count": 1466
+      "count": 1485
     },
     {
       "day": "2026-03-22",
       "platform": "app_store",
-      "count": 1470
+      "count": 1489
     },
     {
       "day": "2026-03-23",
       "platform": "app_store",
-      "count": 1475
+      "count": 1493
     },
     {
       "day": "2026-03-24",
       "platform": "app_store",
-      "count": 1480
+      "count": 1498
     },
     {
       "day": "2026-03-25",
       "platform": "app_store",
-      "count": 1482
+      "count": 1501
     },
     {
       "day": "2026-03-26",
       "platform": "app_store",
-      "count": 1490
+      "count": 1510
     },
     {
       "day": "2026-03-27",
       "platform": "app_store",
-      "count": 1494
+      "count": 1513
     },
     {
       "day": "2026-03-28",
       "platform": "app_store",
-      "count": 1495
+      "count": 1514
     },
     {
       "day": "2026-03-29",
       "platform": "app_store",
-      "count": 1496
+      "count": 1515
     },
     {
       "day": "2026-03-30",
       "platform": "app_store",
-      "count": 1503
+      "count": 1522
     },
     {
       "day": "2026-03-31",
       "platform": "app_store",
-      "count": 1509
+      "count": 1528
     },
     {
       "day": "2026-04-01",
       "platform": "app_store",
-      "count": 1516
+      "count": 1534
     },
     {
       "day": "2026-04-02",
       "platform": "app_store",
-      "count": 1520
+      "count": 1539
     },
     {
       "day": "2026-04-03",
       "platform": "app_store",
-      "count": 1523
+      "count": 1542
     },
     {
       "day": "2026-04-04",
       "platform": "app_store",
-      "count": 1526
+      "count": 1545
     },
     {
       "day": "2026-04-05",
       "platform": "app_store",
-      "count": 1526
+      "count": 1545
     },
     {
       "day": "2026-04-06",
       "platform": "app_store",
-      "count": 1533
+      "count": 1552
     },
     {
       "day": "2026-04-07",
       "platform": "app_store",
-      "count": 1539
+      "count": 1557
     },
     {
       "day": "2026-04-08",
       "platform": "app_store",
-      "count": 1542
+      "count": 1560
     },
     {
       "day": "2026-04-09",
       "platform": "app_store",
-      "count": 1546
+      "count": 1564
     },
     {
       "day": "2026-04-10",
       "platform": "app_store",
-      "count": 1551
+      "count": 1569
     },
     {
       "day": "2026-04-11",
       "platform": "app_store",
-      "count": 1552
+      "count": 1570
     },
     {
       "day": "2026-04-12",
       "platform": "app_store",
-      "count": 1555
+      "count": 1572
     },
     {
       "day": "2026-04-13",
       "platform": "app_store",
-      "count": 1558
+      "count": 1575
     },
     {
       "day": "2026-04-14",
       "platform": "app_store",
-      "count": 1561
+      "count": 1578
     },
     {
       "day": "2026-04-15",
       "platform": "app_store",
-      "count": 1565
+      "count": 1582
     },
     {
       "day": "2026-04-16",
       "platform": "app_store",
-      "count": 1569
+      "count": 1586
     },
     {
       "day": "2026-04-17",
       "platform": "app_store",
-      "count": 1572
+      "count": 1591
     },
     {
       "day": "2026-04-18",
       "platform": "app_store",
-      "count": 1572
+      "count": 1592
     },
     {
       "day": "2026-04-19",
       "platform": "app_store",
-      "count": 1576
+      "count": 1595
     },
     {
       "day": "2026-04-20",
       "platform": "app_store",
-      "count": 1578
+      "count": 1597
     },
     {
       "day": "2026-04-21",
       "platform": "app_store",
-      "count": 1585
+      "count": 1604
     },
     {
       "day": "2026-04-22",
       "platform": "app_store",
-      "count": 1588
+      "count": 1607
     },
     {
       "day": "2026-04-23",
       "platform": "app_store",
-      "count": 1593
+      "count": 1613
     },
     {
       "day": "2026-04-24",
       "platform": "app_store",
-      "count": 1597
+      "count": 1618
     },
     {
       "day": "2026-04-25",
       "platform": "app_store",
-      "count": 1599
+      "count": 1620
     },
     {
       "day": "2026-04-26",
       "platform": "app_store",
-      "count": 1604
+      "count": 1624
     },
     {
       "day": "2026-04-27",
       "platform": "app_store",
-      "count": 1610
+      "count": 1629
     },
     {
       "day": "2026-04-28",
       "platform": "app_store",
-      "count": 1616
+      "count": 1634
     },
     {
       "day": "2026-04-29",
       "platform": "app_store",
-      "count": 1621
+      "count": 1639
     },
     {
       "day": "2026-04-30",
       "platform": "app_store",
-      "count": 1625
+      "count": 1644
     },
     {
       "day": "2026-05-01",
       "platform": "app_store",
-      "count": 1628
+      "count": 1647
     },
     {
       "day": "2026-05-02",
       "platform": "app_store",
-      "count": 1628
+      "count": 1647
     },
     {
       "day": "2026-05-03",
       "platform": "app_store",
-      "count": 1632
+      "count": 1651
     },
     {
       "day": "2026-05-04",
       "platform": "app_store",
-      "count": 1639
+      "count": 1658
     },
     {
       "day": "2026-05-05",
       "platform": "app_store",
-      "count": 1643
+      "count": 1662
     },
     {
       "day": "2026-05-06",
       "platform": "app_store",
-      "count": 1648
+      "count": 1666
     },
     {
       "day": "2026-05-07",
       "platform": "app_store",
-      "count": 1652
+      "count": 1670
     },
     {
       "day": "2026-05-08",
       "platform": "app_store",
-      "count": 1657
+      "count": 1676
     },
     {
       "day": "2026-05-09",
       "platform": "app_store",
-      "count": 1657
+      "count": 1676
     },
     {
       "day": "2026-05-10",
       "platform": "app_store",
-      "count": 1659
+      "count": 1678
     },
     {
       "day": "2026-05-11",
       "platform": "app_store",
-      "count": 1665
+      "count": 1684
     },
     {
       "day": "2026-05-12",
       "platform": "app_store",
-      "count": 1669
+      "count": 1691
     },
     {
       "day": "2026-05-13",
       "platform": "app_store",
-      "count": 1672
+      "count": 1693
     },
     {
       "day": "2026-05-14",
       "platform": "app_store",
-      "count": 1675
+      "count": 1696
     },
     {
       "day": "2026-05-15",
       "platform": "app_store",
-      "count": 1680
+      "count": 1702
     },
     {
       "day": "2026-05-16",
       "platform": "app_store",
-      "count": 1681
+      "count": 1703
     },
     {
       "day": "2026-05-17",
       "platform": "app_store",
-      "count": 1682
+      "count": 1704
     },
     {
       "day": "2026-05-18",
       "platform": "app_store",
-      "count": 1684
+      "count": 1706
     },
     {
       "day": "2026-05-19",
       "platform": "app_store",
-      "count": 1689
+      "count": 1713
     },
     {
       "day": "2026-05-20",
       "platform": "app_store",
-      "count": 1695
+      "count": 1719
     },
     {
       "day": "2026-05-21",
       "platform": "app_store",
-      "count": 1699
+      "count": 1723
     },
     {
       "day": "2026-05-22",
       "platform": "app_store",
-      "count": 1704
+      "count": 1728
     },
     {
       "day": "2026-05-23",
       "platform": "app_store",
-      "count": 1704
+      "count": 1728
     },
     {
       "day": "2026-05-24",
       "platform": "app_store",
-      "count": 1705
+      "count": 1728
     },
     {
       "day": "2026-05-25",
       "platform": "app_store",
-      "count": 1709
+      "count": 1732
     },
     {
       "day": "2026-05-26",
       "platform": "app_store",
-      "count": 1712
+      "count": 1737
     },
     {
       "day": "2026-05-27",
       "platform": "app_store",
-      "count": 1718
+      "count": 1745
     },
     {
       "day": "2026-05-28",
       "platform": "app_store",
-      "count": 1722
+      "count": 1749
     },
     {
       "day": "2026-05-29",
       "platform": "app_store",
-      "count": 1726
+      "count": 1753
     },
     {
       "day": "2026-05-30",
       "platform": "app_store",
-      "count": 1730
+      "count": 1756
     },
     {
       "day": "2026-05-31",
       "platform": "app_store",
-      "count": 1735
+      "count": 1760
     },
     {
       "day": "2026-06-01",
       "platform": "app_store",
-      "count": 1738
+      "count": 1763
     },
     {
       "day": "2026-06-02",
       "platform": "app_store",
-      "count": 1744
+      "count": 1768
     },
     {
       "day": "2026-06-03",
       "platform": "app_store",
-      "count": 1747
+      "count": 1773
     },
     {
       "day": "2026-06-04",
       "platform": "app_store",
-      "count": 1750
+      "count": 1775
     },
     {
       "day": "2026-06-05",
       "platform": "app_store",
-      "count": 1753
+      "count": 1777
     },
     {
       "day": "2026-06-06",
       "platform": "app_store",
-      "count": 1757
+      "count": 1781
     },
     {
       "day": "2026-06-07",
       "platform": "app_store",
-      "count": 1759
+      "count": 1783
     },
     {
       "day": "2026-06-08",
       "platform": "app_store",
-      "count": 1761
+      "count": 1785
     },
     {
       "day": "2026-06-09",
       "platform": "app_store",
-      "count": 1766
+      "count": 1791
     },
     {
       "day": "2026-06-10",
       "platform": "app_store",
-      "count": 1769
+      "count": 1794
     },
     {
       "day": "2026-06-11",
       "platform": "app_store",
-      "count": 1778
+      "count": 1802
     },
     {
       "day": "2026-06-12",
       "platform": "app_store",
-      "count": 1783
+      "count": 1807
     },
     {
       "day": "2026-06-13",
       "platform": "app_store",
-      "count": 1785
+      "count": 1809
     },
     {
       "day": "2026-06-14",
       "platform": "app_store",
-      "count": 1789
+      "count": 1814
     },
     {
       "day": "2026-06-15",
       "platform": "app_store",
-      "count": 1798
+      "count": 1827
     },
     {
       "day": "2026-06-16",
       "platform": "app_store",
-      "count": 1804
+      "count": 1834
     },
     {
       "day": "2026-06-17",
       "platform": "app_store",
-      "count": 1807
+      "count": 1836
     },
     {
       "day": "2026-06-18",
       "platform": "app_store",
-      "count": 1817
+      "count": 1847
     },
     {
       "day": "2026-06-19",
       "platform": "app_store",
-      "count": 1818
+      "count": 1849
     },
     {
       "day": "2026-06-20",
       "platform": "app_store",
-      "count": 1819
+      "count": 1850
     },
     {
       "day": "2026-06-21",
       "platform": "app_store",
-      "count": 1820
+      "count": 1851
     },
     {
       "day": "2026-06-22",
       "platform": "app_store",
-      "count": 1826
+      "count": 1857
     },
     {
       "day": "2026-06-23",
       "platform": "app_store",
-      "count": 1831
+      "count": 1863
     },
     {
       "day": "2026-06-24",
       "platform": "app_store",
-      "count": 1837
+      "count": 1868
     },
     {
       "day": "2026-06-25",
       "platform": "app_store",
-      "count": 1842
+      "count": 1873
     },
     {
       "day": "2026-06-26",
       "platform": "app_store",
-      "count": 1846
+      "count": 1878
     },
     {
       "day": "2026-06-27",
       "platform": "app_store",
-      "count": 1848
+      "count": 1880
     },
     {
       "day": "2026-06-28",
       "platform": "app_store",
-      "count": 1851
+      "count": 1883
     },
     {
       "day": "2026-06-29",
       "platform": "app_store",
-      "count": 1854
+      "count": 1884
     },
     {
       "day": "2026-06-30",
       "platform": "app_store",
-      "count": 1861
+      "count": 1889
     },
     {
       "day": "2026-07-01",
       "platform": "app_store",
-      "count": 1865
+      "count": 1893
     },
     {
       "day": "2026-07-02",
       "platform": "app_store",
-      "count": 1873
+      "count": 1901
     },
     {
       "day": "2026-07-03",
       "platform": "app_store",
-      "count": 1873
+      "count": 1902
     },
     {
       "day": "2026-07-04",
       "platform": "app_store",
-      "count": 1873
+      "count": 1902
     },
     {
       "day": "2026-07-05",
       "platform": "app_store",
-      "count": 1875
+      "count": 1904
     },
     {
       "day": "2026-07-06",
       "platform": "app_store",
-      "count": 1876
+      "count": 1905
     },
     {
       "day": "2026-07-07",
       "platform": "app_store",
-      "count": 1880
+      "count": 1909
     },
     {
       "day": "2026-07-08",
       "platform": "app_store",
-      "count": 1885
+      "count": 1914
     },
     {
       "day": "2026-07-09",
       "platform": "app_store",
-      "count": 1892
+      "count": 1922
     },
     {
       "day": "2026-07-10",
       "platform": "app_store",
-      "count": 1896
+      "count": 1926
     },
     {
       "day": "2026-07-11",
       "platform": "app_store",
-      "count": 1897
+      "count": 1927
     },
     {
       "day": "2026-07-12",
       "platform": "app_store",
-      "count": 1901
+      "count": 1933
     },
     {
       "day": "2026-07-13",
       "platform": "app_store",
-      "count": 1904
+      "count": 1936
     },
     {
       "day": "2026-07-14",
       "platform": "app_store",
-      "count": 1908
+      "count": 1941
     },
     {
       "day": "2026-07-15",
       "platform": "app_store",
-      "count": 1916
+      "count": 1949
     },
     {
       "day": "2026-07-16",
       "platform": "app_store",
-      "count": 1923
+      "count": 1956
     },
     {
       "day": "2026-07-17",
       "platform": "app_store",
-      "count": 1929
+      "count": 1961
     },
     {
       "day": "2026-07-18",
       "platform": "app_store",
-      "count": 1931
+      "count": 1964
     },
     {
       "day": "2026-07-19",
       "platform": "app_store",
-      "count": 1934
+      "count": 1967
     },
     {
       "day": "2026-07-20",
       "platform": "app_store",
-      "count": 1938
+      "count": 1971
     },
     {
       "day": "2026-07-21",
       "platform": "app_store",
-      "count": 1944
+      "count": 1977
     },
     {
       "day": "2026-07-22",
       "platform": "app_store",
-      "count": 1952
+      "count": 1985
     },
     {
       "day": "2026-07-23",
       "platform": "app_store",
-      "count": 1958
+      "count": 1990
     },
     {
       "day": "2026-07-24",
       "platform": "app_store",
-      "count": 1961
+      "count": 1993
     },
     {
       "day": "2026-07-25",
       "platform": "app_store",
-      "count": 1962
+      "count": 1994
     },
     {
       "day": "2026-07-26",
       "platform": "app_store",
-      "count": 1964
+      "count": 1997
     },
     {
       "day": "2026-07-27",
       "platform": "app_store",
-      "count": 1966
+      "count": 1999
     },
     {
       "day": "2026-07-28",
       "platform": "app_store",
-      "count": 1974
+      "count": 2009
     },
     {
       "day": "2026-07-29",
       "platform": "app_store",
-      "count": 1980
+      "count": 2015
     },
     {
       "day": "2026-07-30",
       "platform": "app_store",
-      "count": 1983
+      "count": 2017
     },
     {
       "day": "2026-07-31",
       "platform": "app_store",
-      "count": 1990
+      "count": 2025
     },
     {
       "day": "2026-08-01",
       "platform": "app_store",
-      "count": 1990
+      "count": 2025
     },
     {
       "day": "2026-08-02",
       "platform": "app_store",
-      "count": 1991
+      "count": 2026
     },
     {
       "day": "2026-08-03",
       "platform": "app_store",
-      "count": 1993
+      "count": 2027
     },
     {
       "day": "2026-08-04",
       "platform": "app_store",
-      "count": 1999
+      "count": 2033
     },
     {
       "day": "2026-08-05",
       "platform": "app_store",
-      "count": 2003
+      "count": 2037
     },
     {
       "day": "2026-08-06",
       "platform": "app_store",
-      "count": 2010
+      "count": 2044
     },
     {
       "day": "2026-08-07",
       "platform": "app_store",
-      "count": 2012
+      "count": 2046
     },
     {
       "day": "2026-08-08",
       "platform": "app_store",
-      "count": 2014
+      "count": 2048
     },
     {
       "day": "2026-08-09",
       "platform": "app_store",
-      "count": 2014
+      "count": 2048
     },
     {
       "day": "2026-08-10",
       "platform": "app_store",
-      "count": 2020
+      "count": 2053
     },
     {
       "day": "2026-08-11",
       "platform": "app_store",
-      "count": 2025
+      "count": 2057
     },
     {
       "day": "2026-08-12",
       "platform": "app_store",
-      "count": 2030
+      "count": 2062
     },
     {
       "day": "2026-08-13",
       "platform": "app_store",
-      "count": 2039
+      "count": 2070
     },
     {
       "day": "2026-08-14",
       "platform": "app_store",
-      "count": 2050
+      "count": 2081
     },
     {
       "day": "2026-08-15",
       "platform": "app_store",
-      "count": 2051
+      "count": 2082
     },
     {
       "day": "2026-08-16",
       "platform": "app_store",
-      "count": 2055
+      "count": 2085
     },
     {
       "day": "2026-08-17",
       "platform": "app_store",
-      "count": 2064
+      "count": 2094
     },
     {
       "day": "2026-08-18",
       "platform": "app_store",
-      "count": 2068
+      "count": 2097
     },
     {
       "day": "2026-08-19",
       "platform": "app_store",
-      "count": 2073
+      "count": 2102
     },
     {
       "day": "2026-08-20",
       "platform": "app_store",
-      "count": 2079
+      "count": 2109
     },
     {
       "day": "2026-08-21",
       "platform": "app_store",
-      "count": 2081
+      "count": 2110
     },
     {
       "day": "2026-08-22",
       "platform": "app_store",
-      "count": 2084
+      "count": 2114
     },
     {
       "day": "2026-08-23",
       "platform": "app_store",
-      "count": 2087
+      "count": 2119
     },
     {
       "day": "2026-08-24",
       "platform": "app_store",
-      "count": 2090
+      "count": 2122
     },
     {
       "day": "2026-08-25",
       "platform": "app_store",
-      "count": 2094
+      "count": 2126
     },
     {
       "day": "2026-08-26",
       "platform": "app_store",
-      "count": 2100
+      "count": 2130
     },
     {
       "day": "2026-08-27",
       "platform": "app_store",
-      "count": 2106
+      "count": 2135
     },
     {
       "day": "2026-08-28",
       "platform": "app_store",
-      "count": 2110
+      "count": 2138
     },
     {
       "day": "2026-08-29",
       "platform": "app_store",
-      "count": 2115
+      "count": 2143
     },
     {
       "day": "2026-08-30",
       "platform": "app_store",
-      "count": 2115
+      "count": 2143
     },
     {
       "day": "2026-08-31",
       "platform": "app_store",
-      "count": 2117
+      "count": 2145
     },
     {
       "day": "2026-09-01",
       "platform": "app_store",
-      "count": 2131
+      "count": 2160
     },
     {
       "day": "2026-09-02",
       "platform": "app_store",
-      "count": 2137
+      "count": 2165
     },
     {
       "day": "2026-09-03",
       "platform": "app_store",
-      "count": 2141
+      "count": 2170
     },
     {
       "day": "2026-09-04",
       "platform": "app_store",
-      "count": 2148
+      "count": 2176
     },
     {
       "day": "2026-09-05",
       "platform": "app_store",
-      "count": 2151
+      "count": 2179
     },
     {
       "day": "2026-09-06",
       "platform": "app_store",
-      "count": 2152
+      "count": 2180
     },
     {
       "day": "2026-09-07",
       "platform": "app_store",
-      "count": 2157
+      "count": 2185
     },
     {
       "day": "2026-09-08",
       "platform": "app_store",
-      "count": 2169
+      "count": 2199
     },
     {
       "day": "2026-09-09",
       "platform": "app_store",
-      "count": 2174
+      "count": 2204
     },
     {
       "day": "2026-09-10",
       "platform": "app_store",
-      "count": 2182
+      "count": 2209
     },
     {
       "day": "2026-09-11",
       "platform": "app_store",
-      "count": 2188
+      "count": 2215
     },
     {
       "day": "2026-09-12",
       "platform": "app_store",
-      "count": 2192
+      "count": 2218
     },
     {
       "day": "2026-09-13",
       "platform": "app_store",
-      "count": 2193
+      "count": 2219
     },
     {
       "day": "2026-09-14",
       "platform": "app_store",
-      "count": 2201
+      "count": 2227
     },
     {
       "day": "2026-09-15",
       "platform": "app_store",
-      "count": 2206
+      "count": 2234
     },
     {
       "day": "2026-09-16",
       "platform": "app_store",
-      "count": 2216
+      "count": 2244
     },
     {
       "day": "2026-09-17",
       "platform": "app_store",
-      "count": 2224
+      "count": 2252
     },
     {
       "day": "2026-09-18",
       "platform": "app_store",
-      "count": 2229
+      "count": 2255
     },
     {
       "day": "2026-09-19",
       "platform": "app_store",
-      "count": 2230
+      "count": 2256
     },
     {
       "day": "2026-09-20",
       "platform": "app_store",
-      "count": 2233
+      "count": 2259
     },
     {
       "day": "2026-09-21",
       "platform": "app_store",
-      "count": 2237
+      "count": 2264
     },
     {
       "day": "2026-09-22",
       "platform": "app_store",
-      "count": 2241
+      "count": 2269
     },
     {
       "day": "2026-09-23",
       "platform": "app_store",
-      "count": 2248
+      "count": 2277
     },
     {
       "day": "2026-09-24",
       "platform": "app_store",
-      "count": 2254
+      "count": 2283
     },
     {
       "day": "2026-09-25",
       "platform": "app_store",
-      "count": 2259
+      "count": 2287
     },
     {
       "day": "2026-09-26",
       "platform": "app_store",
-      "count": 2260
+      "count": 2288
     },
     {
       "day": "2026-09-27",
       "platform": "app_store",
-      "count": 2261
+      "count": 2289
     },
     {
       "day": "2026-09-28",
       "platform": "app_store",
-      "count": 2263
+      "count": 2291
     },
     {
       "day": "2026-09-29",
       "platform": "app_store",
-      "count": 2263
+      "count": 2291
     },
     {
       "day": "2026-09-30",
       "platform": "app_store",
-      "count": 2268
+      "count": 2296
     },
     {
       "day": "2026-10-01",
       "platform": "app_store",
-      "count": 2274
+      "count": 2302
     },
     {
       "day": "2026-10-02",
       "platform": "app_store",
-      "count": 2278
+      "count": 2307
     },
     {
       "day": "2026-10-03",
       "platform": "app_store",
-      "count": 2282
+      "count": 2311
     },
     {
       "day": "2026-10-04",
       "platform": "app_store",
-      "count": 2285
+      "count": 2313
     },
     {
       "day": "2026-10-05",
       "platform": "app_store",
-      "count": 2289
+      "count": 2316
     },
     {
       "day": "2026-10-06",
       "platform": "app_store",
-      "count": 2297
+      "count": 2324
     },
     {
       "day": "2026-10-07",
       "platform": "app_store",
-      "count": 2304
+      "count": 2329
     },
     {
       "day": "2026-10-08",
       "platform": "app_store",
-      "count": 2316
+      "count": 2343
     },
     {
       "day": "2026-10-09",
       "platform": "app_store",
-      "count": 2319
+      "count": 2346
     },
     {
       "day": "2026-10-10",
       "platform": "app_store",
-      "count": 2322
+      "count": 2349
     },
     {
       "day": "2026-10-11",
       "platform": "app_store",
-      "count": 2326
+      "count": 2353
     },
     {
       "day": "2026-10-12",
       "platform": "app_store",
-      "count": 2331
+      "count": 2358
     }
   ],
   "coverage": {
     "google_play": {
-      "total_current_apps": 298,
-      "known_release_dates": 253
+      "total_current_apps": 286,
+      "known_release_dates": 245
     },
     "app_store": {
-      "total_current_apps": 2918,
-      "known_release_dates": 2632
+      "total_current_apps": 2949,
+      "known_release_dates": 2677
     }
   }
 }
