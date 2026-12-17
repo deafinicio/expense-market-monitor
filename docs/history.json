@@ -881,9 +881,41 @@
       "count": 291,
       "discovered": 294,
       "config_hash": "67589f83c3da"
+    },
+    {
+      "day": "2026-12-17",
+      "platform": "app_store",
+      "count": 2935,
+      "discovered": 3170,
+      "config_hash": "67589f83c3da"
+    },
+    {
+      "day": "2026-12-17",
+      "platform": "google_play",
+      "count": 286,
+      "discovered": 289,
+      "config_hash": "67589f83c3da"
     }
   ],
   "runs": [
+    {
+      "day": "2026-12-17",
+      "platform": "google_play",
+      "status": "ok",
+      "queries_ok": 34,
+      "queries_total": 34,
+      "error": "",
+      "checked_at": "2026-12-17T07:12:38.836670+00:00"
+    },
+    {
+      "day": "2026-12-17",
+      "platform": "app_store",
+      "status": "ok",
+      "queries_ok": 34,
+      "queries_total": 34,
+      "error": "",
+      "checked_at": "2026-12-17T07:13:16.183501+00:00"
+    },
     {
       "day": "2026-12-16",
       "platform": "google_play",

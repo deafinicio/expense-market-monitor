@@ -1,6 +1,6 @@
 {
   "google_play": {
-    "day": "2026-12-16",
+    "day": "2026-12-17",
     "apps": [
       {
         "id": "com.onem.finance",
@@ -18,19 +18,19 @@
         "url": "https://play.google.com/store/apps/details?id=pl.mektosoftware.app4gr"
       },
       {
-        "id": "online.analystlab.budgetholder",
-        "name": "AI Family Budget: Expenses",
-        "url": "https://play.google.com/store/apps/details?id=online.analystlab.budgetholder"
-      },
-      {
-        "id": "com.cuentate.aimoney",
-        "name": "AI Money: Controle de Gastos",
-        "url": "https://play.google.com/store/apps/details?id=com.cuentate.aimoney"
+        "id": "com.edureminder.moneymanager",
+        "name": "AI Money Manager: Orçamento",
+        "url": "https://play.google.com/store/apps/details?id=com.edureminder.moneymanager"
       },
       {
         "id": "app.aming.balance",
         "name": "AMing Balance - 記帳與資產追蹤",
         "url": "https://play.google.com/store/apps/details?id=app.aming.balance"
+      },
+      {
+        "id": "com.money.manager.ex.android",
+        "name": "Android Money Manager Ex",
+        "url": "https://play.google.com/store/apps/details?id=com.money.manager.ex.android"
       },
       {
         "id": "com.yodabi.budgetvault",
@@ -48,21 +48,6 @@
         "url": "https://play.google.com/store/apps/details?id=com.beyondbudget"
       },
       {
-        "id": "com.seremailragno.bef",
-        "name": "Bilancio Economico Familiare",
-        "url": "https://play.google.com/store/apps/details?id=com.seremailragno.bef"
-      },
-      {
-        "id": "it.appbilancio.bilancio_familiare",
-        "name": "Bilancio Familiare",
-        "url": "https://play.google.com/store/apps/details?id=it.appbilancio.bilancio_familiare"
-      },
-      {
-        "id": "it.blessing.finanzaefede",
-        "name": "Bilancio Familiare e Fede",
-        "url": "https://play.google.com/store/apps/details?id=it.blessing.finanzaefede"
-      },
-      {
         "id": "com.bilanciofamiliare.app",
         "name": "Bilancio Familiare: Spese",
         "url": "https://play.google.com/store/apps/details?id=com.bilanciofamiliare.app"
@@ -74,7 +59,7 @@
       },
       {
         "id": "com.rammigsoftware.bluecoins",
-        "name": "Bluecoins Finance & Budget",
+        "name": "Bluecoins — Фінанси та бюджет",
         "url": "https://play.google.com/store/apps/details?id=com.rammigsoftware.bluecoins"
       },
       {
@@ -118,9 +103,9 @@
         "url": "https://play.google.com/store/apps/details?id=com.teocoding.budgettracker"
       },
       {
-        "id": "com.dojdu.budget",
-        "name": "Budget: Family Finances",
-        "url": "https://play.google.com/store/apps/details?id=com.dojdu.budget"
+        "id": "easy.expense.tracker",
+        "name": "Budget View: Expense Tracker",
+        "url": "https://play.google.com/store/apps/details?id=easy.expense.tracker"
       },
       {
         "id": "com.budgetgoal.mobile",
@@ -178,14 +163,14 @@
         "url": "https://play.google.com/store/apps/details?id=com.calendarbudget.mobile"
       },
       {
+        "id": "com.goldenroots.cashdiary",
+        "name": "CashDiary - Controle de Gastos",
+        "url": "https://play.google.com/store/apps/details?id=com.goldenroots.cashdiary"
+      },
+      {
         "id": "com.budget.tracker_app",
         "name": "Cashew—Expense Budget Tracker",
         "url": "https://play.google.com/store/apps/details?id=com.budget.tracker_app"
-      },
-      {
-        "id": "com.officialbrain.spending_tracker",
-        "name": "CashFlow: Controle Financeiro",
-        "url": "https://play.google.com/store/apps/details?id=com.officialbrain.spending_tracker"
       },
       {
         "id": "com.reneph.moneytracker",
@@ -218,6 +203,11 @@
         "url": "https://play.google.com/store/apps/details?id=com.munzhkin.catatuangku"
       },
       {
+        "id": "com.picdev.newcontaiApp",
+        "name": "ContAI : Assistente financeiro",
+        "url": "https://play.google.com/store/apps/details?id=com.picdev.newcontaiApp"
+      },
+      {
         "id": "br.com.francisco.contasemdia",
         "name": "Contas em Dia – Contas a Pagar",
         "url": "https://play.google.com/store/apps/details?id=br.com.francisco.contasemdia"
@@ -226,11 +216,6 @@
         "id": "com.controlfinanzas",
         "name": "Control Finanzas: Personales",
         "url": "https://play.google.com/store/apps/details?id=com.controlfinanzas"
-      },
-      {
-        "id": "com.paymovegestaofinanceira.app",
-        "name": "Controle de gastos diários",
-        "url": "https://play.google.com/store/apps/details?id=com.paymovegestaofinanceira.app"
       },
       {
         "id": "com.contaemdia.conta_em_dia",
@@ -313,6 +298,11 @@
         "url": "https://play.google.com/store/apps/details?id=kr.co.yjteam.dailypay"
       },
       {
+        "id": "com.bizce.accountbook",
+        "name": "DEFTER - Para Yönetimi",
+        "url": "https://play.google.com/store/apps/details?id=com.bizce.accountbook"
+      },
+      {
         "id": "br.devmore.calendario_financeiro",
         "name": "Despesas -  controle de gastos",
         "url": "https://play.google.com/store/apps/details?id=br.devmore.calendario_financeiro"
@@ -358,6 +348,11 @@
         "url": "https://play.google.com/store/apps/details?id=com.everydollar.android"
       },
       {
+        "id": "com.finance.expanager",
+        "name": "Expanager: Controle de Gastos",
+        "url": "https://play.google.com/store/apps/details?id=com.finance.expanager"
+      },
+      {
         "id": "com.subdial.expend",
         "name": "eXpend: Presupuesto un hábito",
         "url": "https://play.google.com/store/apps/details?id=com.subdial.expend"
@@ -378,14 +373,14 @@
         "url": "https://play.google.com/store/apps/details?id=com.handyapps.expenseiq"
       },
       {
+        "id": "com.expensemanager",
+        "name": "Expense Manager",
+        "url": "https://play.google.com/store/apps/details?id=com.expensemanager"
+      },
+      {
         "id": "com.budget.cloud",
         "name": "Expense Manager ・ My Budget",
         "url": "https://play.google.com/store/apps/details?id=com.budget.cloud"
-      },
-      {
-        "id": "expense.tracker.income.receipt.budget",
-        "name": "Expense Tracker & Budget App",
-        "url": "https://play.google.com/store/apps/details?id=expense.tracker.income.receipt.budget"
       },
       {
         "id": "com.jtnrdev.expensetrackerapp",
@@ -428,6 +423,11 @@
         "url": "https://play.google.com/store/apps/details?id=com.blodhgard.easybudget"
       },
       {
+        "id": "in.usefulapp.timelybills",
+        "name": "Faturas, Orçamento e despesas",
+        "url": "https://play.google.com/store/apps/details?id=in.usefulapp.timelybills"
+      },
+      {
         "id": "com.ux_services.finapp",
         "name": "Fin – Budgetplaner & Haushalt",
         "url": "https://play.google.com/store/apps/details?id=com.ux_services.finapp"
@@ -464,7 +464,7 @@
       },
       {
         "id": "com.lowkeynova.fino",
-        "name": "Fino – Облік витрат і бюджет",
+        "name": "Fino – Controle de gastos",
         "url": "https://play.google.com/store/apps/details?id=com.lowkeynova.fino"
       },
       {
@@ -518,6 +518,11 @@
         "url": "https://play.google.com/store/apps/details?id=br.com.gestaodedespesas"
       },
       {
+        "id": "com.dorular.parily",
+        "name": "Gelir Gider & Bütçe Takibi",
+        "url": "https://play.google.com/store/apps/details?id=com.dorular.parily"
+      },
+      {
         "id": "com.preserdogan.parapusula",
         "name": "Gelir Gider Takip: ParaPusula",
         "url": "https://play.google.com/store/apps/details?id=com.preserdogan.parapusula"
@@ -531,6 +536,16 @@
         "id": "uy.com.coinapp.coin",
         "name": "Gestor de despesas e Finanças",
         "url": "https://play.google.com/store/apps/details?id=uy.com.coinapp.coin"
+      },
+      {
+        "id": "app.money.tracker.pro",
+        "name": "Gestor de dinheiro e orçamento",
+        "url": "https://play.google.com/store/apps/details?id=app.money.tracker.pro"
+      },
+      {
+        "id": "expense.tracker.income.receipt.budget",
+        "name": "Gestor de Finanças e Despesas",
+        "url": "https://play.google.com/store/apps/details?id=expense.tracker.income.receipt.budget"
       },
       {
         "id": "app.SpendingTrackerExpenseManager",
@@ -558,11 +573,6 @@
         "url": "https://play.google.com/store/apps/details?id=com.hemensatbana.harcama"
       },
       {
-        "id": "ac.expense.tracker.budgetplanner",
-        "name": "Harcama Takibi: Bütçe Yönetimi",
-        "url": "https://play.google.com/store/apps/details?id=ac.expense.tracker.budgetplanner"
-      },
-      {
         "id": "com.mehmetcetin.harcamatakip",
         "name": "Harcama Takip & Akıllı Fiş",
         "url": "https://play.google.com/store/apps/details?id=com.mehmetcetin.harcamatakip"
@@ -571,11 +581,6 @@
         "id": "com.harcamatakip.moneymanager",
         "name": "Harcama Takip - Money Manager",
         "url": "https://play.google.com/store/apps/details?id=com.harcamatakip.moneymanager"
-      },
-      {
-        "id": "de.ownrecord.haushaltsbuch",
-        "name": "Haushaltsbuch",
-        "url": "https://play.google.com/store/apps/details?id=de.ownrecord.haushaltsbuch"
       },
       {
         "id": "com.wagma.kobu",
@@ -608,6 +613,11 @@
         "url": "https://play.google.com/store/apps/details?id=com.aistudio.haushaltsbuch.kixmpz"
       },
       {
+        "id": "expense.tracker.budget.ai",
+        "name": "Haushaltsbuch: Budget AI",
+        "url": "https://play.google.com/store/apps/details?id=expense.tracker.budget.ai"
+      },
+      {
         "id": "app.onepeek",
         "name": "Haushaltsbuch: Geld Verstehen",
         "url": "https://play.google.com/store/apps/details?id=app.onepeek"
@@ -616,11 +626,6 @@
         "id": "com.keepsoft.homebuh.lite",
         "name": "Home Bookkeeping",
         "url": "https://play.google.com/store/apps/details?id=com.keepsoft.homebuh.lite"
-      },
-      {
-        "id": "com.anishu.homebudget.full",
-        "name": "Home Budget with Sync",
-        "url": "https://play.google.com/store/apps/details?id=com.anishu.homebudget.full"
       },
       {
         "id": "incomeexpense.incomeexpense",
@@ -633,11 +638,6 @@
         "url": "https://play.google.com/store/apps/details?id=com.ivy.wallet"
       },
       {
-        "id": "com.mobilewareinc.ixpenseit_pro",
-        "name": "iXpenseIt Pro: expense, cashfl",
-        "url": "https://play.google.com/store/apps/details?id=com.mobilewareinc.ixpenseit_pro"
-      },
-      {
         "id": "com.mobilewareinc.ixpenseit",
         "name": "iXpenseIt: expense, cashflow, ",
         "url": "https://play.google.com/store/apps/details?id=com.mobilewareinc.ixpenseit"
@@ -648,11 +648,6 @@
         "url": "https://play.google.com/store/apps/details?id=com.jagadish.expensetrack"
       },
       {
-        "id": "com.kharchatracker.app",
-        "name": "Kharcha Tracker: Expense Diary",
-        "url": "https://play.google.com/store/apps/details?id=com.kharchatracker.app"
-      },
-      {
         "id": "com.finapp.app",
         "name": "Kontto: Finanças Pessoais",
         "url": "https://play.google.com/store/apps/details?id=com.finapp.app"
@@ -661,11 +656,6 @@
         "id": "com.twobirdstalk.lichy",
         "name": "Lichy: гроші і витрати",
         "url": "https://play.google.com/store/apps/details?id=com.twobirdstalk.lichy"
-      },
-      {
-        "id": "com.ktwtechnologies.moneyledgers",
-        "name": "Livro de dinheiro : Despesa",
-        "url": "https://play.google.com/store/apps/details?id=com.ktwtechnologies.moneyledgers"
       },
       {
         "id": "com.mikjoe.org.fly",
@@ -753,6 +743,11 @@
         "url": "https://play.google.com/store/apps/details?id=com.fledger.expensemanager"
       },
       {
+        "id": "com.monarchmoney.mobile",
+        "name": "Monarch: Budget & Track Money",
+        "url": "https://play.google.com/store/apps/details?id=com.monarchmoney.mobile"
+      },
+      {
         "id": "com.monefy.app.lite",
         "name": "Monefy: Presupuesto y finanzas",
         "url": "https://play.google.com/store/apps/details?id=com.monefy.app.lite"
@@ -766,11 +761,6 @@
         "id": "hk.moneon",
         "name": "Moneon – облік витрат, бюджет",
         "url": "https://play.google.com/store/apps/details?id=hk.moneon"
-      },
-      {
-        "id": "com.clickland.monetal.free",
-        "name": "Monetal - Expense Tracker",
-        "url": "https://play.google.com/store/apps/details?id=com.clickland.monetal.free"
       },
       {
         "id": "com.flexvel.monetix",
@@ -798,6 +788,11 @@
         "url": "https://play.google.com/store/apps/details?id=com.wildducklabs.moneymanager"
       },
       {
+        "id": "thexperimental.company.moneymanager",
+        "name": "Money Manager & Budget Tracker",
+        "url": "https://play.google.com/store/apps/details?id=thexperimental.company.moneymanager"
+      },
+      {
         "id": "com.cashflow.daily.expensemanager",
         "name": "Money Manager & Budget Tracker",
         "url": "https://play.google.com/store/apps/details?id=com.cashflow.daily.expensemanager"
@@ -816,6 +811,11 @@
         "id": "money.budget.planner.tracker",
         "name": "Money Manager - Budget App",
         "url": "https://play.google.com/store/apps/details?id=money.budget.planner.tracker"
+      },
+      {
+        "id": "com.dausthaan.moneymanager",
+        "name": "Money Manager - Track Expense",
+        "url": "https://play.google.com/store/apps/details?id=com.dausthaan.moneymanager"
       },
       {
         "id": "com.hastik.money_manager",
@@ -874,13 +874,18 @@
       },
       {
         "id": "com.zotiger.accountbook",
-        "name": "Money+ Asistente Dinero Lindo",
+        "name": "Money+ Cute Expense Tracker",
         "url": "https://play.google.com/store/apps/details?id=com.zotiger.accountbook"
       },
       {
         "id": "com.jwantplan.moneytrack",
         "name": "MoneyLog - シンプル家計簿・支出管理",
         "url": "https://play.google.com/store/apps/details?id=com.jwantplan.moneytrack"
+      },
+      {
+        "id": "com.komorebi.kakeibo",
+        "name": "MoneyNote: Expense & Budget",
+        "url": "https://play.google.com/store/apps/details?id=com.komorebi.kakeibo"
       },
       {
         "id": "com.monoteapp",
@@ -928,11 +933,6 @@
         "url": "https://play.google.com/store/apps/details?id=com.e1c.pFinance"
       },
       {
-        "id": "com.horizonlabs.orcamentoservicos",
-        "name": "Orçamento e Ordem de Serviço",
-        "url": "https://play.google.com/store/apps/details?id=com.horizonlabs.orcamentoservicos"
-      },
-      {
         "id": "com.rvtecnologia.orbase",
         "name": "Orçamento Facil",
         "url": "https://play.google.com/store/apps/details?id=com.rvtecnologia.orbase"
@@ -948,9 +948,9 @@
         "url": "https://play.google.com/store/apps/details?id=com.jacksonlira.orcamentopessoal"
       },
       {
-        "id": "easy.expense.tracker",
-        "name": "Orçamento: Gastos e Receitas",
-        "url": "https://play.google.com/store/apps/details?id=easy.expense.tracker"
+        "id": "com.orcamento.pro",
+        "name": "Orçamento PRO: Orç. e Recibo",
+        "url": "https://play.google.com/store/apps/details?id=com.orcamento.pro"
       },
       {
         "id": "inc.osidori",
@@ -969,13 +969,8 @@
       },
       {
         "id": "app.pefi",
-        "name": "Pefi: Kontrola Wydatków",
+        "name": "Pefi: Controle de Despesas",
         "url": "https://play.google.com/store/apps/details?id=app.pefi"
-      },
-      {
-        "id": "com.swalloworkstudio.rakurakukakeibo",
-        "name": "Pennyworth - Spending Tracker",
-        "url": "https://play.google.com/store/apps/details?id=com.swalloworkstudio.rakurakukakeibo"
       },
       {
         "id": "com.expense.moneycontrol.expense.cashflowtracker",
@@ -1001,6 +996,11 @@
         "id": "com.anonymous.planejagastos",
         "name": "PlanejaGastos",
         "url": "https://play.google.com/store/apps/details?id=com.anonymous.planejagastos"
+      },
+      {
+        "id": "com.scorpions.expansemanager",
+        "name": "Pocket -Budget Expense Tracker",
+        "url": "https://play.google.com/store/apps/details?id=com.scorpions.expansemanager"
       },
       {
         "id": "com.aravindsrinivas.pocketclear",
@@ -1058,13 +1058,8 @@
         "url": "https://play.google.com/store/apps/details?id=com.hpp.daftree"
       },
       {
-        "id": "app.snoop",
-        "name": "Snoop Finance | Budget Tracker",
-        "url": "https://play.google.com/store/apps/details?id=app.snoop"
-      },
-      {
         "id": "com.brightapps.moneymanager",
-        "name": "Somino: Money Manager, gastos",
+        "name": "Somino: Money Manager, бюджет",
         "url": "https://play.google.com/store/apps/details?id=com.brightapps.moneymanager"
       },
       {
@@ -1088,23 +1083,13 @@
         "url": "https://play.google.com/store/apps/details?id=melandru.lonicera"
       },
       {
-        "id": "org.tsafack.homeledger",
-        "name": "StillMoney: Haushaltsbuch",
-        "url": "https://play.google.com/store/apps/details?id=org.tsafack.homeledger"
-      },
-      {
-        "id": "com.expense.tracker.budget.planner.money.manager",
-        "name": "Suivi Dépenses et Budget",
-        "url": "https://play.google.com/store/apps/details?id=com.expense.tracker.budget.planner.money.manager"
-      },
-      {
         "id": "com.jojdevx.expense.tracker",
         "name": "Sumlio: Витрати та Бюджет",
         "url": "https://play.google.com/store/apps/details?id=com.jojdevx.expense.tracker"
       },
       {
         "id": "com.thirdframestudios.android.expensoor",
-        "name": "Toshl Finance - budget manager",
+        "name": "Toshl Finanzas gastos ingresos",
         "url": "https://play.google.com/store/apps/details?id=com.thirdframestudios.android.expensoor"
       },
       {
@@ -1123,14 +1108,14 @@
         "url": "https://play.google.com/store/apps/details?id=de.ourbudget.adfree"
       },
       {
-        "id": "com.visorfinance.visor",
-        "name": "Visor: Finanças Pessoais e IA",
-        "url": "https://play.google.com/store/apps/details?id=com.visorfinance.visor"
-      },
-      {
         "id": "com.droid4you.application.wallet",
         "name": "Wallet: Budget Expense Tracker",
         "url": "https://play.google.com/store/apps/details?id=com.droid4you.application.wallet"
+      },
+      {
+        "id": "com.moneytracker.expensetracker.app",
+        "name": "WalletNote: 지출 관리",
+        "url": "https://play.google.com/store/apps/details?id=com.moneytracker.expensetracker.app"
       },
       {
         "id": "com.weeklybudgeting.weeklyapp",
@@ -1158,9 +1143,9 @@
         "url": "https://play.google.com/store/apps/details?id=pl.jakwydaje"
       },
       {
-        "id": "ru.zenmoney.androidsub",
-        "name": "Zenmoney: expense tracker",
-        "url": "https://play.google.com/store/apps/details?id=ru.zenmoney.androidsub"
+        "id": "com.youneedabudget.evergreen.app",
+        "name": "YNAB",
+        "url": "https://play.google.com/store/apps/details?id=com.youneedabudget.evergreen.app"
       },
       {
         "id": "com.zoho.expense",
@@ -1188,9 +1173,9 @@
         "url": "https://play.google.com/store/apps/details?id=com.creamsoft.whereismymoney"
       },
       {
-        "id": "com.komorebi.kakeibo",
-        "name": "Домашній бюджет: облік витрат",
-        "url": "https://play.google.com/store/apps/details?id=com.komorebi.kakeibo"
+        "id": "ru.zenmoney.androidsub",
+        "name": "Дзен-мані: облік витрат",
+        "url": "https://play.google.com/store/apps/details?id=ru.zenmoney.androidsub"
       },
       {
         "id": "com.blogspot.accountingutilities",
@@ -1201,11 +1186,6 @@
         "id": "com.soge.expensetracker",
         "name": "Облік витрат і бюджет",
         "url": "https://play.google.com/store/apps/details?id=com.soge.expensetracker"
-      },
-      {
-        "id": "expense.tracker.budget.ai",
-        "name": "Облік витрат: Бюджет AI",
-        "url": "https://play.google.com/store/apps/details?id=expense.tracker.budget.ai"
       },
       {
         "id": "com.karakasli.hesaptutpro",
@@ -1238,19 +1218,14 @@
         "url": "https://play.google.com/store/apps/details?id=com.atabany.trackexpenses"
       },
       {
-        "id": "com.bizce.accountbook",
-        "name": "دفتر - المدير المالي",
-        "url": "https://play.google.com/store/apps/details?id=com.bizce.accountbook"
-      },
-      {
-        "id": "com.dausthaan.moneymanager",
-        "name": "مدير الأموال - تتبع النفقات",
-        "url": "https://play.google.com/store/apps/details?id=com.dausthaan.moneymanager"
-      },
-      {
         "id": "cc.wusool.masroofati",
         "name": "مصاريف | متتبع المصاريف الذكي",
         "url": "https://play.google.com/store/apps/details?id=cc.wusool.masroofati"
+      },
+      {
+        "id": "tech.malaa.personal",
+        "name": "ملاءة: تابع مصاريفك واستثمر",
+        "url": "https://play.google.com/store/apps/details?id=tech.malaa.personal"
       },
       {
         "id": "com.cashflow.expense_tracker",
@@ -1333,6 +1308,11 @@
         "url": "https://play.google.com/store/apps/details?id=jp.co.rakuten.personalfinance"
       },
       {
+        "id": "com.swalloworkstudio.rakurakukakeibo",
+        "name": "毎日家計簿 - シンプルな家計簿アプリ",
+        "url": "https://play.google.com/store/apps/details?id=com.swalloworkstudio.rakurakukakeibo"
+      },
+      {
         "id": "com.bestrie.aa",
         "name": "百事AA记账-免费多人AI自动记账APP",
         "url": "https://play.google.com/store/apps/details?id=com.bestrie.aa"
@@ -1379,13 +1359,8 @@
       },
       {
         "id": "kr.co.gagebu",
-        "name": "가계부 - 지출·예산·자산 관리",
+        "name": "가계부 - AI 자동입력·예산·자산 관리",
         "url": "https://play.google.com/store/apps/details?id=kr.co.gagebu"
-      },
-      {
-        "id": "com.paycheckledger.app",
-        "name": "가계부/실수령액계산기",
-        "url": "https://play.google.com/store/apps/details?id=com.paycheckledger.app"
       },
       {
         "id": "com.jjujjo.accountbook",
@@ -1393,19 +1368,9 @@
         "url": "https://play.google.com/store/apps/details?id=com.jjujjo.accountbook"
       },
       {
-        "id": "com.kkulbook.autoexpense.tracker.free",
-        "name": "꿀 가계부 - 자동 가계부, 카드 알림 지출관리",
-        "url": "https://play.google.com/store/apps/details?id=com.kkulbook.autoexpense.tracker.free"
-      },
-      {
         "id": "com.nhn.android.moneybook",
         "name": "네이버 가계부–카드자동등록-NAVER MONEYBOOK",
         "url": "https://play.google.com/store/apps/details?id=com.nhn.android.moneybook"
-      },
-      {
-        "id": "com.irienn.dailyledger",
-        "name": "데일리 가계부",
-        "url": "https://play.google.com/store/apps/details?id=com.irienn.dailyledger"
       },
       {
         "id": "com.dencreak.spbook",
@@ -1433,14 +1398,14 @@
         "url": "https://play.google.com/store/apps/details?id=com.weple.moneybook"
       },
       {
+        "id": "cashbook.app.hs",
+        "name": "좋은 가계부",
+        "url": "https://play.google.com/store/apps/details?id=cashbook.app.hs"
+      },
+      {
         "id": "com.chagokchagok.lifelog",
         "name": "차곡차곡 - 가계부·용돈기입장·저축 챌린지",
         "url": "https://play.google.com/store/apps/details?id=com.chagokchagok.lifelog"
-      },
-      {
-        "id": "com.collco.cashbook",
-        "name": "초간편 가계부 - 3초 입력 & 부부 공유 가계부",
-        "url": "https://play.google.com/store/apps/details?id=com.collco.cashbook"
       },
       {
         "id": "com.bigfont.gagyebu",
@@ -1448,9 +1413,19 @@
         "url": "https://play.google.com/store/apps/details?id=com.bigfont.gagyebu"
       },
       {
+        "id": "com.trabee.exnote.travel",
+        "name": "트라비포켓: 여행 가계부, 여행 기록",
+        "url": "https://play.google.com/store/apps/details?id=com.trabee.exnote.travel"
+      },
+      {
         "id": "com.madeuse.PersonalFinance",
         "name": "플로우 가계부",
         "url": "https://play.google.com/store/apps/details?id=com.madeuse.PersonalFinance"
+      },
+      {
+        "id": "com.feedlab.moneybook.pro",
+        "name": "피드 가계부 Pro - 문자연동, 자산관리, 편한가계부",
+        "url": "https://play.google.com/store/apps/details?id=com.feedlab.moneybook.pro"
       },
       {
         "id": "com.quadnightvision.hanjipbudget",
@@ -1460,7 +1435,7 @@
     ]
   },
   "app_store": {
-    "day": "2026-12-16",
+    "day": "2026-12-17",
     "apps": [
       {
         "id": "6761527884",
@@ -1481,6 +1456,11 @@
         "id": "6761515274",
         "name": "168司機雷達 - 計程車記帳、路況預警、熱點分析",
         "url": "https://apps.apple.com/tw/app/168%E5%8F%B8%E6%A9%9F%E9%9B%B7%E9%81%94-%E8%A8%88%E7%A8%8B%E8%BB%8A%E8%A8%98%E5%B8%B3-%E8%B7%AF%E6%B3%81%E9%A0%90%E8%AD%A6-%E7%86%B1%E9%BB%9E%E5%88%86%E6%9E%90/id6761515274?uo=4"
+      },
+      {
+        "id": "1092491157",
+        "name": "1tap receipts: Tax & Expenses",
+        "url": "https://apps.apple.com/us/app/1tap-receipts-tax-expenses/id1092491157?uo=4"
       },
       {
         "id": "6781699829",
@@ -1521,11 +1501,6 @@
         "id": "1584701597",
         "name": "4grosze - Envelope Budgeting",
         "url": "https://apps.apple.com/pl/app/4grosze-envelope-budgeting/id1584701597?uo=4"
-      },
-      {
-        "id": "1422523462",
-        "name": "52 Week Money Saving Challenge",
-        "url": "https://apps.apple.com/gb/app/52-week-money-saving-challenge/id1422523462?uo=4"
       },
       {
         "id": "1342708631",
@@ -1578,11 +1553,6 @@
         "url": "https://apps.apple.com/us/app/abukai-expense-reports-receipt/id370662888?uo=4"
       },
       {
-        "id": "1596113242",
-        "name": "Account & Expense Manager",
-        "url": "https://apps.apple.com/gb/app/account-expense-manager/id1596113242?uo=4"
-      },
-      {
         "id": "880944538",
         "name": "Account Book - Money Manager",
         "url": "https://apps.apple.com/gb/app/account-book-money-manager/id880944538?uo=4"
@@ -1608,11 +1578,6 @@
         "url": "https://apps.apple.com/id/app/accrual-money-manager/id6825272166?uo=4"
       },
       {
-        "id": "1517829258",
-        "name": "Acquisti",
-        "url": "https://apps.apple.com/it/app/acquisti/id1517829258?uo=4"
-      },
-      {
         "id": "325777858",
         "name": "Active Money Pro",
         "url": "https://apps.apple.com/gb/app/active-money-pro/id325777858?uo=4"
@@ -1636,11 +1601,6 @@
         "id": "1551792816",
         "name": "Agenda Boa: Gestão e Pedidos",
         "url": "https://apps.apple.com/br/app/agenda-boa-gest%C3%A3o-e-pedidos/id1551792816?uo=4"
-      },
-      {
-        "id": "1135683789",
-        "name": "Agenda: Daily Planner",
-        "url": "https://apps.apple.com/us/app/agenda-daily-planner/id1135683789?uo=4"
       },
       {
         "id": "6499044750",
@@ -1808,11 +1768,6 @@
         "url": "https://apps.apple.com/us/app/amounts-budget-expense-tracker/id738654899?uo=4"
       },
       {
-        "id": "1554825627",
-        "name": "An Post Money",
-        "url": "https://apps.apple.com/gb/app/an-post-money/id1554825627?uo=4"
-      },
-      {
         "id": "6769844558",
         "name": "Anaam",
         "url": "https://apps.apple.com/sa/app/anaam/id6769844558?uo=4"
@@ -1898,11 +1853,6 @@
         "url": "https://apps.apple.com/sa/app/atlas-expenses-debt-tracker/id6840319944?uo=4"
       },
       {
-        "id": "6801475037",
-        "name": "Atoiku: Budget e spese",
-        "url": "https://apps.apple.com/it/app/atoiku-budget-e-spese/id6801475037?uo=4"
-      },
-      {
         "id": "6785972310",
         "name": "Atur Uang: Catatan Keuangan",
         "url": "https://apps.apple.com/id/app/atur-uang-catatan-keuangan/id6785972310?uo=4"
@@ -1933,6 +1883,21 @@
         "url": "https://apps.apple.com/de/app/ausgaben-tracker-accountit/id1559425430?uo=4"
       },
       {
+        "id": "6769458156",
+        "name": "Ausgaben Tracker - Monveo",
+        "url": "https://apps.apple.com/de/app/ausgaben-tracker-monveo/id6769458156?uo=4"
+      },
+      {
+        "id": "6762287077",
+        "name": "Ausgaben Tracker: Bill Tracker",
+        "url": "https://apps.apple.com/de/app/ausgaben-tracker-bill-tracker/id6762287077?uo=4"
+      },
+      {
+        "id": "6806290220",
+        "name": "Ausgaben Tracker: FullWallet",
+        "url": "https://apps.apple.com/de/app/ausgaben-tracker-fullwallet/id6806290220?uo=4"
+      },
+      {
         "id": "6740299816",
         "name": "Ausgaben Tracker: ReceiptGenie",
         "url": "https://apps.apple.com/de/app/ausgaben-tracker-receiptgenie/id6740299816?uo=4"
@@ -1961,11 +1926,6 @@
         "id": "6840144817",
         "name": "Ausgaben-Tracker: Moneytend",
         "url": "https://apps.apple.com/de/app/ausgaben-tracker-moneytend/id6840144817?uo=4"
-      },
-      {
-        "id": "1671458192",
-        "name": "Auto Manager",
-        "url": "https://apps.apple.com/it/app/auto-manager/id1671458192?uo=4"
       },
       {
         "id": "6833219379",
@@ -2054,23 +2014,18 @@
       },
       {
         "id": "1644294113",
-        "name": "Basic AusgabenTracker",
-        "url": "https://apps.apple.com/de/app/basic-ausgabentracker/id1644294113?uo=4"
+        "name": "Basic Expense Tracker",
+        "url": "https://apps.apple.com/us/app/basic-expense-tracker/id1644294113?uo=4"
       },
       {
         "id": "6757653703",
         "name": "Basil: Private Expense Tracker",
-        "url": "https://apps.apple.com/gb/app/basil-private-expense-tracker/id6757653703?uo=4"
+        "url": "https://apps.apple.com/us/app/basil-private-expense-tracker/id6757653703?uo=4"
       },
       {
         "id": "325813155",
         "name": "BBVA España | Banca Online",
         "url": "https://apps.apple.com/es/app/bbva-espa%C3%B1a-banca-online/id325813155?uo=4"
-      },
-      {
-        "id": "1554488878",
-        "name": "Beacon Budget: Money Manager",
-        "url": "https://apps.apple.com/us/app/beacon-budget-money-manager/id1554488878?uo=4"
       },
       {
         "id": "6739036460",
@@ -2145,7 +2100,7 @@
       {
         "id": "6818927443",
         "name": "Beyond Budget: Budget Planner",
-        "url": "https://apps.apple.com/ua/app/beyond-budget-budget-planner/id6818927443?uo=4"
+        "url": "https://apps.apple.com/us/app/beyond-budget-budget-planner/id6818927443?uo=4"
       },
       {
         "id": "6835483226",
@@ -2256,6 +2211,11 @@
         "id": "6791054376",
         "name": "Billo: Control de Gastos",
         "url": "https://apps.apple.com/mx/app/billo-control-de-gastos/id6791054376?uo=4"
+      },
+      {
+        "id": "6747298065",
+        "name": "Billsy: Ausgaben Tracker",
+        "url": "https://apps.apple.com/de/app/billsy-ausgaben-tracker/id6747298065?uo=4"
       },
       {
         "id": "1546735490",
@@ -2374,8 +2334,8 @@
       },
       {
         "id": "6796619200",
-        "name": "Boti: Control de gastos",
-        "url": "https://apps.apple.com/es/app/boti-control-de-gastos/id6796619200?uo=4"
+        "name": "Boti: Budget Expense Tracker",
+        "url": "https://apps.apple.com/us/app/boti-budget-expense-tracker/id6796619200?uo=4"
       },
       {
         "id": "6745309794",
@@ -2391,11 +2351,6 @@
         "id": "462977200",
         "name": "Bradesco Net Empresa: Conta PJ",
         "url": "https://apps.apple.com/br/app/bradesco-net-empresa-conta-pj/id462977200?uo=4"
-      },
-      {
-        "id": "6764386218",
-        "name": "Breadsheet: Expense Tracker",
-        "url": "https://apps.apple.com/us/app/breadsheet-expense-tracker/id6764386218?uo=4"
       },
       {
         "id": "6770339353",
@@ -2465,7 +2420,7 @@
       {
         "id": "6830181218",
         "name": "Budgely: Budget Planner",
-        "url": "https://apps.apple.com/ua/app/budgely-budget-planner/id6830181218?uo=4"
+        "url": "https://apps.apple.com/us/app/budgely-budget-planner/id6830181218?uo=4"
       },
       {
         "id": "6800877596",
@@ -2511,11 +2466,6 @@
         "id": "6739451368",
         "name": "Budget & Net Worth: Investr",
         "url": "https://apps.apple.com/pl/app/budget-net-worth-investr/id6739451368?uo=4"
-      },
-      {
-        "id": "1495927649",
-        "name": "Budget - Easy Money Saving App",
-        "url": "https://apps.apple.com/us/app/budget-easy-money-saving-app/id1495927649?uo=4"
       },
       {
         "id": "6766147588",
@@ -2603,6 +2553,11 @@
         "url": "https://apps.apple.com/us/app/budget-buckets-pro/id6739982145?uo=4"
       },
       {
+        "id": "1561495064",
+        "name": "Budget Buddy Financial",
+        "url": "https://apps.apple.com/us/app/budget-buddy-financial/id1561495064?uo=4"
+      },
+      {
         "id": "1584798027",
         "name": "Budget Buddy: Controla gastos",
         "url": "https://apps.apple.com/es/app/budget-buddy-controla-gastos/id1584798027?uo=4"
@@ -2611,6 +2566,11 @@
         "id": "6758464704",
         "name": "Budget Buddy: Expense Manager",
         "url": "https://apps.apple.com/ua/app/budget-buddy-expense-manager/id6758464704?uo=4"
+      },
+      {
+        "id": "6737816424",
+        "name": "Budget Buddy: Money Manager",
+        "url": "https://apps.apple.com/gb/app/budget-buddy-money-manager/id6737816424?uo=4"
       },
       {
         "id": "6826842337",
@@ -2645,7 +2605,7 @@
       {
         "id": "1186679692",
         "name": "Budget Expense Tracker|Manager",
-        "url": "https://apps.apple.com/gb/app/budget-expense-tracker-manager/id1186679692?uo=4"
+        "url": "https://apps.apple.com/us/app/budget-expense-tracker-manager/id1186679692?uo=4"
       },
       {
         "id": "1640091876",
@@ -2669,8 +2629,8 @@
       },
       {
         "id": "1533403452",
-        "name": "Budget Hound: Expense Tracker",
-        "url": "https://apps.apple.com/us/app/budget-hound-expense-tracker/id1533403452?uo=4"
+        "name": "Budget Hound: Money Tracker",
+        "url": "https://apps.apple.com/gb/app/budget-hound-money-tracker/id1533403452?uo=4"
       },
       {
         "id": "1483567635",
@@ -2700,12 +2660,12 @@
       {
         "id": "6748381854",
         "name": "Budget Planner & Trackerㅤ",
-        "url": "https://apps.apple.com/gb/app/budget-planner-tracker%E3%85%A4/id6748381854?uo=4"
+        "url": "https://apps.apple.com/us/app/budget-planner-tracker%E3%85%A4/id6748381854?uo=4"
       },
       {
-        "id": "6742319730",
-        "name": "Budget Planner + Money Manager",
-        "url": "https://apps.apple.com/us/app/budget-planner-money-manager/id6742319730?uo=4"
+        "id": "514532449",
+        "name": "Budget Planner & Web Sync (income and expense balance calendar)",
+        "url": "https://apps.apple.com/us/app/budget-planner-web-sync-income-and-expense-balance/id514532449?uo=4"
       },
       {
         "id": "6747974396",
@@ -2818,16 +2778,6 @@
         "url": "https://apps.apple.com/us/app/budget-planner-app-tally/id6748555069?uo=4"
       },
       {
-        "id": "6749040657",
-        "name": "Budget Planner App - Zero",
-        "url": "https://apps.apple.com/us/app/budget-planner-app-zero/id6749040657?uo=4"
-      },
-      {
-        "id": "1462555165",
-        "name": "Budget Planner App・50/30/20",
-        "url": "https://apps.apple.com/us/app/budget-planner-app-50-30-20/id1462555165?uo=4"
-      },
-      {
         "id": "6642640022",
         "name": "Budget planner by Bottomline",
         "url": "https://apps.apple.com/us/app/budget-planner-by-bottomline/id6642640022?uo=4"
@@ -2916,6 +2866,16 @@
         "id": "6759939133",
         "name": "Budget Planner: Spend Tracker",
         "url": "https://apps.apple.com/ua/app/budget-planner-spend-tracker/id6759939133?uo=4"
+      },
+      {
+        "id": "6819231672",
+        "name": "Budget Planner: WiseFlow AI",
+        "url": "https://apps.apple.com/us/app/budget-planner-wiseflow-ai/id6819231672?uo=4"
+      },
+      {
+        "id": "6444302711",
+        "name": "Budget Planner:Finance Manager",
+        "url": "https://apps.apple.com/us/app/budget-planner-finance-manager/id6444302711?uo=4"
       },
       {
         "id": "1477982881",
@@ -3228,6 +3188,11 @@
         "url": "https://apps.apple.com/es/app/budgito-presupuesto-y-gastos/id1517202361?uo=4"
       },
       {
+        "id": "6761551652",
+        "name": "Budgitrack: Budget App & Bills",
+        "url": "https://apps.apple.com/us/app/budgitrack-budget-app-bills/id6761551652?uo=4"
+      },
+      {
         "id": "580812126",
         "name": "BUDGT Personal Finance Tracker",
         "url": "https://apps.apple.com/gb/app/budgt-personal-finance-tracker/id580812126?uo=4"
@@ -3490,7 +3455,7 @@
       {
         "id": "6813597316",
         "name": "CapBudget: Budget Planner",
-        "url": "https://apps.apple.com/ua/app/capbudget-budget-planner/id6813597316?uo=4"
+        "url": "https://apps.apple.com/us/app/capbudget-budget-planner/id6813597316?uo=4"
       },
       {
         "id": "519089785",
@@ -3538,6 +3503,11 @@
         "url": "https://apps.apple.com/pl/app/cardsight-budget-planner/id6835589633?uo=4"
       },
       {
+        "id": "6471367012",
+        "name": "CarLog: Autokosten & Tankbuch",
+        "url": "https://apps.apple.com/de/app/carlog-autokosten-tankbuch/id6471367012?uo=4"
+      },
+      {
         "id": "6796025441",
         "name": "Carry - Family Budget",
         "url": "https://apps.apple.com/ua/app/carry-family-budget/id6796025441?uo=4"
@@ -3558,14 +3528,14 @@
         "url": "https://apps.apple.com/it/app/cartsnooze-gestione-spese/id6760242574?uo=4"
       },
       {
+        "id": "1632006509",
+        "name": "Cash Book - Balance & Expense",
+        "url": "https://apps.apple.com/us/app/cash-book-balance-expense/id1632006509?uo=4"
+      },
+      {
         "id": "6744659670",
         "name": "Cash Counter: Gestion Budget",
         "url": "https://apps.apple.com/fr/app/cash-counter-gestion-budget/id6744659670?uo=4"
-      },
-      {
-        "id": "1436749337",
-        "name": "Cash Flow Planner",
-        "url": "https://apps.apple.com/us/app/cash-flow-planner/id1436749337?uo=4"
       },
       {
         "id": "6476871327",
@@ -3854,8 +3824,8 @@
       },
       {
         "id": "1447274646",
-        "name": "Cleo AI: Cash Advance & Budget",
-        "url": "https://apps.apple.com/us/app/cleo-ai-cash-advance-budget/id1447274646?uo=4"
+        "name": "Cleo AI: Manage Your Money",
+        "url": "https://apps.apple.com/gb/app/cleo-ai-manage-your-money/id1447274646?uo=4"
       },
       {
         "id": "6801718274",
@@ -3880,7 +3850,7 @@
       {
         "id": "1525126979",
         "name": "Coin Flow: Expense Manager",
-        "url": "https://apps.apple.com/gb/app/coin-flow-expense-manager/id1525126979?uo=4"
+        "url": "https://apps.apple.com/ua/app/coin-flow-expense-manager/id1525126979?uo=4"
       },
       {
         "id": "6839141900",
@@ -4101,11 +4071,6 @@
         "id": "1672723495",
         "name": "Control de Gastos: Expense Now",
         "url": "https://apps.apple.com/mx/app/control-de-gastos-expense-now/id1672723495?uo=4"
-      },
-      {
-        "id": "6772868579",
-        "name": "Control de gastos: GastoClaro",
-        "url": "https://apps.apple.com/es/app/control-de-gastos-gastoclaro/id6772868579?uo=4"
       },
       {
         "id": "6806614497",
@@ -4438,11 +4403,6 @@
         "url": "https://apps.apple.com/us/app/daily-expense-tracker-app/id1453876415?uo=4"
       },
       {
-        "id": "6451375509",
-        "name": "Daily Expenses Calculator",
-        "url": "https://apps.apple.com/us/app/daily-expenses-calculator/id6451375509?uo=4"
-      },
-      {
         "id": "6761923290",
         "name": "Daily Expenses Tracker",
         "url": "https://apps.apple.com/us/app/daily-expenses-tracker/id6761923290?uo=4"
@@ -4698,6 +4658,11 @@
         "url": "https://apps.apple.com/es/app/dollarbird-budget-calendar/id1214299218?uo=4"
       },
       {
+        "id": "6739215932",
+        "name": "Dollarwise: Budget & Tracking",
+        "url": "https://apps.apple.com/us/app/dollarwise-budget-tracking/id6739215932?uo=4"
+      },
+      {
         "id": "6819353117",
         "name": "Domowy: Budget & Expenses",
         "url": "https://apps.apple.com/pl/app/domowy-budget-expenses/id6819353117?uo=4"
@@ -4714,8 +4679,8 @@
       },
       {
         "id": "6760010857",
-        "name": "Drift: 簡單記帳·天天記帳·記帳本",
-        "url": "https://apps.apple.com/tw/app/drift-%E7%B0%A1%E5%96%AE%E8%A8%98%E5%B8%B3-%E5%A4%A9%E5%A4%A9%E8%A8%98%E5%B8%B3-%E8%A8%98%E5%B8%B3%E6%9C%AC/id6760010857?uo=4"
+        "name": "Drift - Gestione Spese",
+        "url": "https://apps.apple.com/it/app/drift-gestione-spese/id6760010857?uo=4"
       },
       {
         "id": "6755087908",
@@ -4863,6 +4828,11 @@
         "url": "https://apps.apple.com/de/app/einkaufsliste-haushaltsbuch/id6741698303?uo=4"
       },
       {
+        "id": "6738723283",
+        "name": "Einkaufsrechner.",
+        "url": "https://apps.apple.com/de/app/einkaufsrechner/id6738723283?uo=4"
+      },
+      {
         "id": "6768629545",
         "name": "Ekstre Analiz: Expense Tracker",
         "url": "https://apps.apple.com/tr/app/ekstre-analiz-expense-tracker/id6768629545?uo=4"
@@ -4935,7 +4905,7 @@
       {
         "id": "6783799704",
         "name": "eply: daily budget planner",
-        "url": "https://apps.apple.com/us/app/eply-daily-budget-planner/id6783799704?uo=4"
+        "url": "https://apps.apple.com/pl/app/eply-daily-budget-planner/id6783799704?uo=4"
       },
       {
         "id": "1156627076",
@@ -4966,11 +4936,6 @@
         "id": "1201234839",
         "name": "Estimate Generator - Zoho",
         "url": "https://apps.apple.com/br/app/estimate-generator-zoho/id1201234839?uo=4"
-      },
-      {
-        "id": "476792478",
-        "name": "ET - Expense Tracker",
-        "url": "https://apps.apple.com/us/app/et-expense-tracker/id476792478?uo=4"
       },
       {
         "id": "6744053850",
@@ -5080,7 +5045,7 @@
       {
         "id": "1020335225",
         "name": "Expense - Spending Tracking",
-        "url": "https://apps.apple.com/gb/app/expense-spending-tracking/id1020335225?uo=4"
+        "url": "https://apps.apple.com/us/app/expense-spending-tracking/id1020335225?uo=4"
       },
       {
         "id": "6472877440",
@@ -5258,11 +5223,6 @@
         "url": "https://apps.apple.com/us/app/expense-tracker-manage-money/id6746187757?uo=4"
       },
       {
-        "id": "6739469411",
-        "name": "Expense tracker - Mocy",
-        "url": "https://apps.apple.com/us/app/expense-tracker-mocy/id6739469411?uo=4"
-      },
-      {
         "id": "6447112647",
         "name": "Expense Tracker - MonAi",
         "url": "https://apps.apple.com/us/app/expense-tracker-monai/id6447112647?uo=4"
@@ -5271,16 +5231,6 @@
         "id": "1320730220",
         "name": "Expense Tracker - Money Note",
         "url": "https://apps.apple.com/us/app/expense-tracker-money-note/id1320730220?uo=4"
-      },
-      {
-        "id": "6804001291",
-        "name": "Expense Tracker - MoneyDot",
-        "url": "https://apps.apple.com/us/app/expense-tracker-moneydot/id6804001291?uo=4"
-      },
-      {
-        "id": "6769458156",
-        "name": "Expense Tracker - Monveo",
-        "url": "https://apps.apple.com/us/app/expense-tracker-monveo/id6769458156?uo=4"
       },
       {
         "id": "6775724566",
@@ -5293,6 +5243,11 @@
         "url": "https://apps.apple.com/ua/app/expense-tracker-penvora/id6807761824?uo=4"
       },
       {
+        "id": "1609633170",
+        "name": "Expense Tracker - RemindPay",
+        "url": "https://apps.apple.com/de/app/expense-tracker-remindpay/id1609633170?uo=4"
+      },
+      {
         "id": "6743055887",
         "name": "Expense tracker - Spendly",
         "url": "https://apps.apple.com/ua/app/expense-tracker-spendly/id6743055887?uo=4"
@@ -5300,7 +5255,7 @@
       {
         "id": "6755404849",
         "name": "Expense Tracker - Spendo",
-        "url": "https://apps.apple.com/ua/app/expense-tracker-spendo/id6755404849?uo=4"
+        "url": "https://apps.apple.com/us/app/expense-tracker-spendo/id6755404849?uo=4"
       },
       {
         "id": "6743250788",
@@ -5321,11 +5276,6 @@
         "id": "6804956572",
         "name": "Expense Tracker : DuitPulse",
         "url": "https://apps.apple.com/id/app/expense-tracker-duitpulse/id6804956572?uo=4"
-      },
-      {
-        "id": "6760190294",
-        "name": "Expense Tracker Genius",
-        "url": "https://apps.apple.com/us/app/expense-tracker-genius/id6760190294?uo=4"
       },
       {
         "id": "760168900",
@@ -5378,9 +5328,9 @@
         "url": "https://apps.apple.com/us/app/expense-tracker-budget-planner/id1670620468?uo=4"
       },
       {
-        "id": "1524018842",
-        "name": "Expense Tracker.",
-        "url": "https://apps.apple.com/us/app/expense-tracker/id1524018842?uo=4"
+        "id": "6670725585",
+        "name": "Expense Tracker. Money Manager",
+        "url": "https://apps.apple.com/us/app/expense-tracker-money-manager/id6670725585?uo=4"
       },
       {
         "id": "6740998554",
@@ -5403,6 +5353,11 @@
         "url": "https://apps.apple.com/ua/app/expense-tracker-budget-ai/id6756522502?uo=4"
       },
       {
+        "id": "6781517172",
+        "name": "Expense Tracker: Budget App",
+        "url": "https://apps.apple.com/us/app/expense-tracker-budget-app/id6781517172?uo=4"
+      },
+      {
         "id": "6762165253",
         "name": "Expense Tracker: Budget Book",
         "url": "https://apps.apple.com/us/app/expense-tracker-budget-book/id6762165253?uo=4"
@@ -5415,7 +5370,7 @@
       {
         "id": "6790497218",
         "name": "Expense Tracker: Budget Log",
-        "url": "https://apps.apple.com/tr/app/expense-tracker-budget-log/id6790497218?uo=4"
+        "url": "https://apps.apple.com/us/app/expense-tracker-budget-log/id6790497218?uo=4"
       },
       {
         "id": "6473705856",
@@ -5446,11 +5401,6 @@
         "id": "1561516009",
         "name": "Expense Tracker: EasyBudget",
         "url": "https://apps.apple.com/us/app/expense-tracker-easybudget/id1561516009?uo=4"
-      },
-      {
-        "id": "6831625096",
-        "name": "Expense Tracker: Ledger",
-        "url": "https://apps.apple.com/us/app/expense-tracker-ledger/id6831625096?uo=4"
       },
       {
         "id": "6766952229",
@@ -5488,6 +5438,11 @@
         "url": "https://apps.apple.com/gb/app/expense-tracker-spending-log/id6773757619?uo=4"
       },
       {
+        "id": "6736650564",
+        "name": "Expense Tracker: Spendo",
+        "url": "https://apps.apple.com/us/app/expense-tracker-spendo/id6736650564?uo=4"
+      },
+      {
         "id": "6779437134",
         "name": "Expense Tracker: SpendSense",
         "url": "https://apps.apple.com/us/app/expense-tracker-spendsense/id6779437134?uo=4"
@@ -5518,6 +5473,11 @@
         "url": "https://apps.apple.com/ua/app/expense-budget-tracker/id1669548999?uo=4"
       },
       {
+        "id": "6759637729",
+        "name": "ExpenseIQ - Budget Planner",
+        "url": "https://apps.apple.com/us/app/expenseiq-budget-planner/id6759637729?uo=4"
+      },
+      {
         "id": "6475636833",
         "name": "Expensense: Expense Tracker",
         "url": "https://apps.apple.com/ua/app/expensense-expense-tracker/id6475636833?uo=4"
@@ -5544,8 +5504,8 @@
       },
       {
         "id": "6760509332",
-        "name": "Expenses Pro: Haushaltsbuch",
-        "url": "https://apps.apple.com/de/app/expenses-pro-haushaltsbuch/id6760509332?uo=4"
+        "name": "Expenses Pro: Budget Tracker",
+        "url": "https://apps.apple.com/us/app/expenses-pro-budget-tracker/id6760509332?uo=4"
       },
       {
         "id": "1492055171",
@@ -5576,6 +5536,11 @@
         "id": "6773878182",
         "name": "Expeny: Budget & Expense",
         "url": "https://apps.apple.com/sa/app/expeny-budget-expense/id6773878182?uo=4"
+      },
+      {
+        "id": "6751338089",
+        "name": "Expenzez: AI Budget Planner",
+        "url": "https://apps.apple.com/us/app/expenzez-ai-budget-planner/id6751338089?uo=4"
       },
       {
         "id": "6782934479",
@@ -5631,6 +5596,11 @@
         "id": "6477822507",
         "name": "Family Home Budget Planner",
         "url": "https://apps.apple.com/us/app/family-home-budget-planner/id6477822507?uo=4"
+      },
+      {
+        "id": "6808354664",
+        "name": "Family Planner By Aethyr",
+        "url": "https://apps.apple.com/id/app/family-planner-by-aethyr/id6808354664?uo=4"
       },
       {
         "id": "6843364281",
@@ -5764,8 +5734,8 @@
       },
       {
         "id": "1521429599",
-        "name": "Finance: Budget Planner",
-        "url": "https://apps.apple.com/ua/app/finance-budget-planner/id1521429599?uo=4"
+        "name": "Finance – Expense Tracker",
+        "url": "https://apps.apple.com/us/app/finance-expense-tracker/id1521429599?uo=4"
       },
       {
         "id": "399206555",
@@ -5844,8 +5814,8 @@
       },
       {
         "id": "6781846083",
-        "name": "Fincend: Mi control de gastos",
-        "url": "https://apps.apple.com/es/app/fincend-mi-control-de-gastos/id6781846083?uo=4"
+        "name": "Fincend: Daily Expense Tracker",
+        "url": "https://apps.apple.com/us/app/fincend-daily-expense-tracker/id6781846083?uo=4"
       },
       {
         "id": "6828682733",
@@ -6153,6 +6123,11 @@
         "url": "https://apps.apple.com/de/app/fiscus-haushaltsbuch/id6835954096?uo=4"
       },
       {
+        "id": "6746050314",
+        "name": "FitBudget: Budget Planner",
+        "url": "https://apps.apple.com/us/app/fitbudget-budget-planner/id6746050314?uo=4"
+      },
+      {
         "id": "6763883069",
         "name": "FIVAMO: Haushaltsbuch & Sparen",
         "url": "https://apps.apple.com/de/app/fivamo-haushaltsbuch-sparen/id6763883069?uo=4"
@@ -6183,6 +6158,11 @@
         "url": "https://apps.apple.com/tr/app/fixfin-expense-tracker/id6787791176?uo=4"
       },
       {
+        "id": "6759840216",
+        "name": "Fixo - Fixkosten Tracker",
+        "url": "https://apps.apple.com/de/app/fixo-fixkosten-tracker/id6759840216?uo=4"
+      },
+      {
         "id": "840810742",
         "name": "Flatastic: Haushalt, WG Planer",
         "url": "https://apps.apple.com/de/app/flatastic-haushalt-wg-planer/id840810742?uo=4"
@@ -6191,11 +6171,6 @@
         "id": "1541584461",
         "name": "Flatify: WG-App mit Putzplan",
         "url": "https://apps.apple.com/de/app/flatify-wg-app-mit-putzplan/id1541584461?uo=4"
-      },
-      {
-        "id": "6757678594",
-        "name": "Fleexo - Gestione spese",
-        "url": "https://apps.apple.com/it/app/fleexo-gestione-spese/id6757678594?uo=4"
       },
       {
         "id": "1621020173",
@@ -6573,6 +6548,11 @@
         "url": "https://apps.apple.com/fr/app/gestion-budget-spendwise/id6758769825?uo=4"
       },
       {
+        "id": "6749040657",
+        "name": "Gestion Budget - Zero",
+        "url": "https://apps.apple.com/fr/app/gestion-budget-zero/id6749040657?uo=4"
+      },
+      {
         "id": "1639786374",
         "name": "Gestion Budget: Billy",
         "url": "https://apps.apple.com/fr/app/gestion-budget-billy/id1639786374?uo=4"
@@ -6586,11 +6566,6 @@
         "id": "1658684422",
         "name": "Gestion Budget: Paris Sportif",
         "url": "https://apps.apple.com/fr/app/gestion-budget-paris-sportif/id1658684422?uo=4"
-      },
-      {
-        "id": "6736650564",
-        "name": "Gestion Budget: Spendo",
-        "url": "https://apps.apple.com/fr/app/gestion-budget-spendo/id6736650564?uo=4"
       },
       {
         "id": "6771847428",
@@ -6698,9 +6673,19 @@
         "url": "https://apps.apple.com/mx/app/gestor-de-gastos-diarios%E3%85%A4%E3%85%A4%E3%85%A4/id6695753721?uo=4"
       },
       {
+        "id": "6503998978",
+        "name": "Gestor de Gastos IA: Receiptix",
+        "url": "https://apps.apple.com/mx/app/gestor-de-gastos-ia-receiptix/id6503998978?uo=4"
+      },
+      {
         "id": "6752515388",
         "name": "Gestor de Gastos NomadExpenses",
         "url": "https://apps.apple.com/mx/app/gestor-de-gastos-nomadexpenses/id6752515388?uo=4"
+      },
+      {
+        "id": "6742319730",
+        "name": "Gestor de Gastos y Finanzas",
+        "url": "https://apps.apple.com/es/app/gestor-de-gastos-y-finanzas/id6742319730?uo=4"
       },
       {
         "id": "6792486550",
@@ -6741,11 +6726,6 @@
         "id": "1546032235",
         "name": "Gift Spending Tracker",
         "url": "https://apps.apple.com/gb/app/gift-spending-tracker/id1546032235?uo=4"
-      },
-      {
-        "id": "479882306",
-        "name": "GiftPlanner",
-        "url": "https://apps.apple.com/us/app/giftplanner/id479882306?uo=4"
       },
       {
         "id": "6819135312",
@@ -6948,11 +6928,6 @@
         "url": "https://apps.apple.com/de/app/haushaltsbuch-f%C3%BCr-numbers/id937929081?uo=4"
       },
       {
-        "id": "6757837510",
-        "name": "Haushaltsbuch mit Finanzplan",
-        "url": "https://apps.apple.com/de/app/haushaltsbuch-mit-finanzplan/id6757837510?uo=4"
-      },
-      {
         "id": "6845080447",
         "name": "Haushaltsbuch Multi",
         "url": "https://apps.apple.com/de/app/haushaltsbuch-multi/id6845080447?uo=4"
@@ -7039,13 +7014,8 @@
       },
       {
         "id": "564479269",
-        "name": "Hinakko 家計簿 支出記入帳",
-        "url": "https://apps.apple.com/jp/app/hinakko-%E5%AE%B6%E8%A8%88%E7%B0%BF-%E6%94%AF%E5%87%BA%E8%A8%98%E5%85%A5%E5%B8%B3/id564479269?uo=4"
-      },
-      {
-        "id": "6801261395",
-        "name": "Hippolife Gestione del cavallo",
-        "url": "https://apps.apple.com/it/app/hippolife-gestione-del-cavallo/id6801261395?uo=4"
+        "name": "Hinakko Spese e Budget",
+        "url": "https://apps.apple.com/it/app/hinakko-spese-e-budget/id564479269?uo=4"
       },
       {
         "id": "1515942507",
@@ -7923,11 +7893,6 @@
         "url": "https://apps.apple.com/ua/app/lumi-budget-expense-tracker/id6754805457?uo=4"
       },
       {
-        "id": "6807538323",
-        "name": "Lunira: Budget Planner",
-        "url": "https://apps.apple.com/us/app/lunira-budget-planner/id6807538323?uo=4"
-      },
-      {
         "id": "6824208965",
         "name": "Luzik: Daily Budget",
         "url": "https://apps.apple.com/ua/app/luzik-daily-budget/id6824208965?uo=4"
@@ -8113,6 +8078,11 @@
         "url": "https://apps.apple.com/de/app/mein-haushaltsbuch-pro-edition/id1152894269?uo=4"
       },
       {
+        "id": "657304280",
+        "name": "Meine Ausgaben- Budgetüberwach",
+        "url": "https://apps.apple.com/de/app/meine-ausgaben-budget%C3%BCberwach/id657304280?uo=4"
+      },
+      {
         "id": "1501886634",
         "name": "Meine Kleinausgaben",
         "url": "https://apps.apple.com/de/app/meine-kleinausgaben/id1501886634?uo=4"
@@ -8141,6 +8111,11 @@
         "id": "1609033867",
         "name": "Meowney : Suivi des dépenses",
         "url": "https://apps.apple.com/fr/app/meowney-suivi-des-d%C3%A9penses/id1609033867?uo=4"
+      },
+      {
+        "id": "1484475031",
+        "name": "Mercer Money",
+        "url": "https://apps.apple.com/gb/app/mercer-money/id1484475031?uo=4"
       },
       {
         "id": "377884617",
@@ -8530,12 +8505,12 @@
       {
         "id": "6758626082",
         "name": "Moneo: Money Manager & Budget",
-        "url": "https://apps.apple.com/ua/app/moneo-money-manager-budget/id6758626082?uo=4"
+        "url": "https://apps.apple.com/gb/app/moneo-money-manager-budget/id6758626082?uo=4"
       },
       {
         "id": "906363437",
         "name": "Moneon – Budget & Expenses",
-        "url": "https://apps.apple.com/us/app/moneon-budget-expenses/id906363437?uo=4"
+        "url": "https://apps.apple.com/ua/app/moneon-budget-expenses/id906363437?uo=4"
       },
       {
         "id": "6802481176",
@@ -8628,14 +8603,14 @@
         "url": "https://apps.apple.com/sa/app/money-door-expenses-budget/id6808463768?uo=4"
       },
       {
-        "id": "1289504900",
-        "name": "Money Easy - Expense Tracker",
-        "url": "https://apps.apple.com/us/app/money-easy-expense-tracker/id1289504900?uo=4"
-      },
-      {
         "id": "6752869195",
         "name": "Money Empire - Idle Game",
         "url": "https://apps.apple.com/gb/app/money-empire-idle-game/id6752869195?uo=4"
+      },
+      {
+        "id": "6757338384",
+        "name": "Money Envelope Budget Planner",
+        "url": "https://apps.apple.com/us/app/money-envelope-budget-planner/id6757338384?uo=4"
       },
       {
         "id": "6786557650",
@@ -8661,6 +8636,11 @@
         "id": "6787610942",
         "name": "Money Hub: Finance Manager",
         "url": "https://apps.apple.com/gb/app/money-hub-finance-manager/id6787610942?uo=4"
+      },
+      {
+        "id": "6760107760",
+        "name": "Money in Motion",
+        "url": "https://apps.apple.com/gb/app/money-in-motion/id6760107760?uo=4"
       },
       {
         "id": "1305691801",
@@ -8695,7 +8675,7 @@
       {
         "id": "6766565294",
         "name": "Money Management - Budget",
-        "url": "https://apps.apple.com/ua/app/money-management-budget/id6766565294?uo=4"
+        "url": "https://apps.apple.com/gb/app/money-management-budget/id6766565294?uo=4"
       },
       {
         "id": "1666043372",
@@ -8705,12 +8685,17 @@
       {
         "id": "6749812351",
         "name": "Money Manager & Budget - Gli",
-        "url": "https://apps.apple.com/ua/app/money-manager-budget-gli/id6749812351?uo=4"
+        "url": "https://apps.apple.com/gb/app/money-manager-budget-gli/id6749812351?uo=4"
       },
       {
         "id": "6746948555",
         "name": "Money Manager & Budget App",
         "url": "https://apps.apple.com/gb/app/money-manager-budget-app/id6746948555?uo=4"
+      },
+      {
+        "id": "6800429828",
+        "name": "Money Manager & Budget Expense",
+        "url": "https://apps.apple.com/gb/app/money-manager-budget-expense/id6800429828?uo=4"
       },
       {
         "id": "6758572076",
@@ -8795,7 +8780,7 @@
       {
         "id": "6818133245",
         "name": "Money Manager – Budget Planner",
-        "url": "https://apps.apple.com/us/app/money-manager-budget-planner/id6818133245?uo=4"
+        "url": "https://apps.apple.com/gb/app/money-manager-budget-planner/id6818133245?uo=4"
       },
       {
         "id": "6755887312",
@@ -8828,14 +8813,14 @@
         "url": "https://apps.apple.com/gb/app/money-manager-spending-tracker/id897334683?uo=4"
       },
       {
-        "id": "6670725585",
-        "name": "Money Manager. Expense Tracker",
-        "url": "https://apps.apple.com/ua/app/money-manager-expense-tracker/id6670725585?uo=4"
-      },
-      {
         "id": "6798941549",
         "name": "Money Manager: AI Budget",
         "url": "https://apps.apple.com/id/app/money-manager-ai-budget/id6798941549?uo=4"
+      },
+      {
+        "id": "6755233339",
+        "name": "Money Manager: Bill Organiser",
+        "url": "https://apps.apple.com/gb/app/money-manager-bill-organiser/id6755233339?uo=4"
       },
       {
         "id": "6448206280",
@@ -8843,14 +8828,14 @@
         "url": "https://apps.apple.com/gb/app/money-manager-bills-budgets/id6448206280?uo=4"
       },
       {
+        "id": "6753874126",
+        "name": "Money Manager: Budget & Save",
+        "url": "https://apps.apple.com/ua/app/money-manager-budget-save/id6753874126?uo=4"
+      },
+      {
         "id": "1604307505",
         "name": "Money Manager: Budget Expense",
         "url": "https://apps.apple.com/gb/app/money-manager-budget-expense/id1604307505?uo=4"
-      },
-      {
-        "id": "6753874126",
-        "name": "Money Manager: Budget Planner!",
-        "url": "https://apps.apple.com/us/app/money-manager-budget-planner/id6753874126?uo=4"
       },
       {
         "id": "6444595808",
@@ -8943,11 +8928,6 @@
         "url": "https://apps.apple.com/us/app/money-pro-personal-finance-ar/id918609651?uo=4"
       },
       {
-        "id": "975565929",
-        "name": "Money Tracker - A weekly budget planner",
-        "url": "https://apps.apple.com/us/app/money-tracker-a-weekly-budget-planner/id975565929?uo=4"
-      },
-      {
         "id": "6757811756",
         "name": "Money tracker - Fynza",
         "url": "https://apps.apple.com/ua/app/money-tracker-fynza/id6757811756?uo=4"
@@ -8971,11 +8951,6 @@
         "id": "6757209828",
         "name": "Money Tracker: Budget Manager",
         "url": "https://apps.apple.com/gb/app/money-tracker-budget-manager/id6757209828?uo=4"
-      },
-      {
-        "id": "6761291672",
-        "name": "Money Tracker: Budget Planner",
-        "url": "https://apps.apple.com/us/app/money-tracker-budget-planner/id6761291672?uo=4"
       },
       {
         "id": "6761251964",
@@ -9225,7 +9200,7 @@
       {
         "id": "1549694221",
         "name": "MoneyThings - Finance Tracker",
-        "url": "https://apps.apple.com/us/app/moneythings-finance-tracker/id1549694221?uo=4"
+        "url": "https://apps.apple.com/gb/app/moneythings-finance-tracker/id1549694221?uo=4"
       },
       {
         "id": "1534255777",
@@ -9259,8 +9234,8 @@
       },
       {
         "id": "1511185140",
-        "name": "MoneyWiz 2027 Budget Planner",
-        "url": "https://apps.apple.com/gb/app/moneywiz-2027-budget-planner/id1511185140?uo=4"
+        "name": "MoneyWiz 2027 Personal Finance",
+        "url": "https://apps.apple.com/us/app/moneywiz-2027-personal-finance/id1511185140?uo=4"
       },
       {
         "id": "1611104556",
@@ -9349,13 +9324,8 @@
       },
       {
         "id": "6670716062",
-        "name": "MONO - AI Expense Tracker",
-        "url": "https://apps.apple.com/us/app/mono-ai-expense-tracker/id6670716062?uo=4"
-      },
-      {
-        "id": "6740202306",
-        "name": "MonoBoost Cancel Subscriptions",
-        "url": "https://apps.apple.com/us/app/monoboost-cancel-subscriptions/id6740202306?uo=4"
+        "name": "MONO - Controle de gastos IA",
+        "url": "https://apps.apple.com/br/app/mono-controle-de-gastos-ia/id6670716062?uo=4"
       },
       {
         "id": "1491162880",
@@ -9539,8 +9509,8 @@
       },
       {
         "id": "1363776139",
-        "name": "My Home Bills - Spese Mensili",
-        "url": "https://apps.apple.com/it/app/my-home-bills-spese-mensili/id1363776139?uo=4"
+        "name": "My Home Bills: Bill Organizer",
+        "url": "https://apps.apple.com/us/app/my-home-bills-bill-organizer/id1363776139?uo=4"
       },
       {
         "id": "765204185",
@@ -9581,6 +9551,11 @@
         "id": "1400584489",
         "name": "MyAsset 家計簿 V3",
         "url": "https://apps.apple.com/jp/app/myasset-%E5%AE%B6%E8%A8%88%E7%B0%BF-v3/id1400584489?uo=4"
+      },
+      {
+        "id": "6789937723",
+        "name": "MyAuto: Kfz-Ausgaben Tracker",
+        "url": "https://apps.apple.com/de/app/myauto-kfz-ausgaben-tracker/id6789937723?uo=4"
       },
       {
         "id": "6759059874",
@@ -9663,11 +9638,6 @@
         "url": "https://apps.apple.com/pl/app/m%C3%B3j-kredyt-nadp%C5%82ata-kredytu/id6791197573?uo=4"
       },
       {
-        "id": "1137882652",
-        "name": "N2F - APP gestione note spese",
-        "url": "https://apps.apple.com/it/app/n2f-app-gestione-note-spese/id1137882652?uo=4"
-      },
-      {
         "id": "6775294487",
         "name": "Nabu: Money Manager & Budget",
         "url": "https://apps.apple.com/tr/app/nabu-money-manager-budget/id6775294487?uo=4"
@@ -9684,8 +9654,8 @@
       },
       {
         "id": "1414541649",
-        "name": "Narvata: Suivi des ventes",
-        "url": "https://apps.apple.com/fr/app/narvata-suivi-des-ventes/id1414541649?uo=4"
+        "name": "Narvata: Sales Tracker",
+        "url": "https://apps.apple.com/us/app/narvata-sales-tracker/id1414541649?uo=4"
       },
       {
         "id": "6776977621",
@@ -9723,14 +9693,19 @@
         "url": "https://apps.apple.com/es/app/neto-control-de-gastos/id6760717286?uo=4"
       },
       {
+        "id": "6840058391",
+        "name": "Nettly: Budget Planner",
+        "url": "https://apps.apple.com/us/app/nettly-budget-planner/id6840058391?uo=4"
+      },
+      {
         "id": "6817830773",
         "name": "Netto: Bütçe & Kart Takibi",
         "url": "https://apps.apple.com/tr/app/netto-b%C3%BCt%C3%A7e-kart-takibi/id6817830773?uo=4"
       },
       {
         "id": "6755906178",
-        "name": "NexSpend: ADHD Expense Tracker",
-        "url": "https://apps.apple.com/us/app/nexspend-adhd-expense-tracker/id6755906178?uo=4"
+        "name": "NexSpend: Gastos para TDAH",
+        "url": "https://apps.apple.com/mx/app/nexspend-gastos-para-tdah/id6755906178?uo=4"
       },
       {
         "id": "6781781933",
@@ -9821,11 +9796,6 @@
         "id": "1552840181",
         "name": "Numilo - Personal Finance",
         "url": "https://apps.apple.com/ua/app/numilo-personal-finance/id1552840181?uo=4"
-      },
-      {
-        "id": "6825845988",
-        "name": "Nummo: Daily Budget Planner",
-        "url": "https://apps.apple.com/us/app/nummo-daily-budget-planner/id6825845988?uo=4"
       },
       {
         "id": "6444591815",
@@ -9921,11 +9891,6 @@
         "id": "6478814169",
         "name": "onticket: Control de gastos",
         "url": "https://apps.apple.com/es/app/onticket-control-de-gastos/id6478814169?uo=4"
-      },
-      {
-        "id": "1526973735",
-        "name": "OpenBudget - Budget and Save",
-        "url": "https://apps.apple.com/us/app/openbudget-budget-and-save/id1526973735?uo=4"
       },
       {
         "id": "6760037565",
@@ -10168,6 +10133,11 @@
         "url": "https://apps.apple.com/kr/app/patterner-%EA%B0%84%EA%B2%B0%ED%95%9C-%EA%B0%80%EA%B3%84%EB%B6%80/id1056120767?uo=4"
       },
       {
+        "id": "6772960597",
+        "name": "Pave - Expense Tracker",
+        "url": "https://apps.apple.com/us/app/pave-expense-tracker/id6772960597?uo=4"
+      },
+      {
         "id": "6757226677",
         "name": "Pay Tracker — Expense Tracking",
         "url": "https://apps.apple.com/tr/app/pay-tracker-expense-tracking/id6757226677?uo=4"
@@ -10323,14 +10293,14 @@
         "url": "https://apps.apple.com/id/app/pennyroot-budget-tracker/id6828574500?uo=4"
       },
       {
+        "id": "6793073167",
+        "name": "PennyWise AI Expense Tracker",
+        "url": "https://apps.apple.com/us/app/pennywise-ai-expense-tracker/id6793073167?uo=4"
+      },
+      {
         "id": "954944283",
         "name": "Pennyworth: Expense Tracker",
         "url": "https://apps.apple.com/gb/app/pennyworth-expense-tracker/id954944283?uo=4"
-      },
-      {
-        "id": "6749833263",
-        "name": "Pensy: Ausgaben-Tracker",
-        "url": "https://apps.apple.com/de/app/pensy-ausgaben-tracker/id6749833263?uo=4"
       },
       {
         "id": "1494319934",
@@ -10388,11 +10358,6 @@
         "url": "https://apps.apple.com/br/app/pierre-ia-financeira-pessoal/id6749781755?uo=4"
       },
       {
-        "id": "1458428639",
-        "name": "Piggy Goals: Money Saving",
-        "url": "https://apps.apple.com/gb/app/piggy-goals-money-saving/id1458428639?uo=4"
-      },
-      {
         "id": "1454928073",
         "name": "Piggy: Money & Expense Tracker",
         "url": "https://apps.apple.com/gb/app/piggy-money-expense-tracker/id1454928073?uo=4"
@@ -10435,12 +10400,12 @@
       {
         "id": "6737360502",
         "name": "Pivo: Expense Tracker & Budget",
-        "url": "https://apps.apple.com/gb/app/pivo-expense-tracker-budget/id6737360502?uo=4"
+        "url": "https://apps.apple.com/us/app/pivo-expense-tracker-budget/id6737360502?uo=4"
       },
       {
         "id": "6804490736",
-        "name": "Pixpense: Controle de Gastos",
-        "url": "https://apps.apple.com/br/app/pixpense-controle-de-gastos/id6804490736?uo=4"
+        "name": "Pixpense: Expense Tracker",
+        "url": "https://apps.apple.com/us/app/pixpense-expense-tracker/id6804490736?uo=4"
       },
       {
         "id": "6470202494",
@@ -10514,8 +10479,8 @@
       },
       {
         "id": "6757503402",
-        "name": "Pocket Clear: Control Gastos",
-        "url": "https://apps.apple.com/es/app/pocket-clear-control-gastos/id6757503402?uo=4"
+        "name": "Pocket Clear: Expense Tracker",
+        "url": "https://apps.apple.com/us/app/pocket-clear-expense-tracker/id6757503402?uo=4"
       },
       {
         "id": "424575621",
@@ -10885,7 +10850,7 @@
       {
         "id": "627878792",
         "name": "Receipt Box - Spending Tracker",
-        "url": "https://apps.apple.com/us/app/receipt-box-spending-tracker/id627878792?uo=4"
+        "url": "https://apps.apple.com/gb/app/receipt-box-spending-tracker/id627878792?uo=4"
       },
       {
         "id": "1292013475",
@@ -10896,11 +10861,6 @@
         "id": "1424280764",
         "name": "Receipt Lens - Expense Tracker",
         "url": "https://apps.apple.com/us/app/receipt-lens-expense-tracker/id1424280764?uo=4"
-      },
-      {
-        "id": "6503998978",
-        "name": "Receipt Scanner - Receiptix",
-        "url": "https://apps.apple.com/us/app/receipt-scanner-receiptix/id6503998978?uo=4"
       },
       {
         "id": "6752840912",
@@ -10991,11 +10951,6 @@
         "id": "6477492940",
         "name": "Remanent",
         "url": "https://apps.apple.com/pl/app/remanent/id6477492940?uo=4"
-      },
-      {
-        "id": "1609633170",
-        "name": "RemindPay: Bill Reminder",
-        "url": "https://apps.apple.com/us/app/remindpay-bill-reminder/id1609633170?uo=4"
       },
       {
         "id": "6824511785",
@@ -11155,7 +11110,7 @@
       {
         "id": "6755553398",
         "name": "Salary Cycle - Budget Planner",
-        "url": "https://apps.apple.com/sa/app/salary-cycle-budget-planner/id6755553398?uo=4"
+        "url": "https://apps.apple.com/us/app/salary-cycle-budget-planner/id6755553398?uo=4"
       },
       {
         "id": "1520424732",
@@ -11408,16 +11363,6 @@
         "url": "https://apps.apple.com/pl/app/shopping-list-shoptick/id6738627071?uo=4"
       },
       {
-        "id": "727632342",
-        "name": "Shut up and count my money",
-        "url": "https://apps.apple.com/gb/app/shut-up-and-count-my-money/id727632342?uo=4"
-      },
-      {
-        "id": "6443736259",
-        "name": "Sidekick: Wealth Management",
-        "url": "https://apps.apple.com/gb/app/sidekick-wealth-management/id6443736259?uo=4"
-      },
-      {
         "id": "6780803948",
         "name": "Siea | سعة",
         "url": "https://apps.apple.com/sa/app/siea-%D8%B3%D8%B9%D8%A9/id6780803948?uo=4"
@@ -11449,8 +11394,8 @@
       },
       {
         "id": "6777039726",
-        "name": "Simple Finance: Presupuesto",
-        "url": "https://apps.apple.com/es/app/simple-finance-presupuesto/id6777039726?uo=4"
+        "name": "Simple Finance: Budget Planner",
+        "url": "https://apps.apple.com/us/app/simple-finance-budget-planner/id6777039726?uo=4"
       },
       {
         "id": "1545505204",
@@ -11481,6 +11426,11 @@
         "id": "6761478113",
         "name": "SimpleWorth - かんたん家計簿",
         "url": "https://apps.apple.com/jp/app/simpleworth-%E3%81%8B%E3%82%93%E3%81%9F%E3%82%93%E5%AE%B6%E8%A8%88%E7%B0%BF/id6761478113?uo=4"
+      },
+      {
+        "id": "6767071818",
+        "name": "SimplifyPocket Expense Tracker",
+        "url": "https://apps.apple.com/us/app/simplifypocket-expense-tracker/id6767071818?uo=4"
       },
       {
         "id": "6757169112",
@@ -11599,8 +11549,8 @@
       },
       {
         "id": "1494348424",
-        "name": "SmartMoney - Budget Planner",
-        "url": "https://apps.apple.com/us/app/smartmoney-budget-planner/id1494348424?uo=4"
+        "name": "SmartMoney - Control de gastos",
+        "url": "https://apps.apple.com/es/app/smartmoney-control-de-gastos/id1494348424?uo=4"
       },
       {
         "id": "6743027963",
@@ -11634,8 +11584,8 @@
       },
       {
         "id": "6813841208",
-        "name": "Sollus: Gestione spese",
-        "url": "https://apps.apple.com/it/app/sollus-gestione-spese/id6813841208?uo=4"
+        "name": "Sollus: Expense Tracker",
+        "url": "https://apps.apple.com/pl/app/sollus-expense-tracker/id6813841208?uo=4"
       },
       {
         "id": "6768180136",
@@ -11808,6 +11758,11 @@
         "url": "https://apps.apple.com/fr/app/spendimo-suivi-des-d%C3%A9penses/id6805529173?uo=4"
       },
       {
+        "id": "6740085856",
+        "name": "Spending & Expense Tracker",
+        "url": "https://apps.apple.com/us/app/spending-expense-tracker/id6740085856?uo=4"
+      },
+      {
         "id": "717831365",
         "name": "Spending 2",
         "url": "https://apps.apple.com/gb/app/spending-2/id717831365?uo=4"
@@ -11841,11 +11796,6 @@
         "id": "6756966167",
         "name": "Spending tracker - Finza",
         "url": "https://apps.apple.com/gb/app/spending-tracker-finza/id6756966167?uo=4"
-      },
-      {
-        "id": "6806290220",
-        "name": "Spending Tracker - FullWallet",
-        "url": "https://apps.apple.com/in/app/spending-tracker-fullwallet/id6806290220?uo=4"
       },
       {
         "id": "6758917375",
@@ -11969,8 +11919,8 @@
       },
       {
         "id": "6778739634",
-        "name": "SpendLog: Easy Expense Tracker",
-        "url": "https://apps.apple.com/us/app/spendlog-easy-expense-tracker/id6778739634?uo=4"
+        "name": "SpendLog: Control de gastos",
+        "url": "https://apps.apple.com/es/app/spendlog-control-de-gastos/id6778739634?uo=4"
       },
       {
         "id": "6760487426",
@@ -11985,7 +11935,7 @@
       {
         "id": "1401126213",
         "name": "SpendMon - Expense Tracker",
-        "url": "https://apps.apple.com/us/app/spendmon-expense-tracker/id1401126213?uo=4"
+        "url": "https://apps.apple.com/gb/app/spendmon-expense-tracker/id1401126213?uo=4"
       },
       {
         "id": "1643069871",
@@ -11995,7 +11945,7 @@
       {
         "id": "1505752740",
         "name": "SpendNotes - Budget Tracker",
-        "url": "https://apps.apple.com/gb/app/spendnotes-budget-tracker/id1505752740?uo=4"
+        "url": "https://apps.apple.com/us/app/spendnotes-budget-tracker/id1505752740?uo=4"
       },
       {
         "id": "6769786164",
@@ -12056,11 +12006,6 @@
         "id": "1524435907",
         "name": "Spendy - Spendings reimagined",
         "url": "https://apps.apple.com/gb/app/spendy-spendings-reimagined/id1524435907?uo=4"
-      },
-      {
-        "id": "6758355322",
-        "name": "Spendy: Budget & Spese",
-        "url": "https://apps.apple.com/it/app/spendy-budget-spese/id6758355322?uo=4"
       },
       {
         "id": "6821884250",
@@ -12133,6 +12078,11 @@
         "url": "https://apps.apple.com/ua/app/spentio-subscription-tracker/id6759229350?uo=4"
       },
       {
+        "id": "6744940078",
+        "name": "Spentra: Ausgaben Tracker",
+        "url": "https://apps.apple.com/de/app/spentra-ausgaben-tracker/id6744940078?uo=4"
+      },
+      {
         "id": "6636539437",
         "name": "Spenzy: Expense, Budget, Split",
         "url": "https://apps.apple.com/id/app/spenzy-expense-budget-split/id6636539437?uo=4"
@@ -12161,11 +12111,6 @@
         "id": "6796525208",
         "name": "Splendo: Split Bills & Costs",
         "url": "https://apps.apple.com/tr/app/splendo-split-bills-costs/id6796525208?uo=4"
-      },
-      {
-        "id": "991473495",
-        "name": "Splid – Abrechnen mit Freunden",
-        "url": "https://apps.apple.com/de/app/splid-abrechnen-mit-freunden/id991473495?uo=4"
       },
       {
         "id": "1665062249",
@@ -12221,11 +12166,6 @@
         "id": "1613127475",
         "name": "Sprouts-Money Expense & Budget",
         "url": "https://apps.apple.com/gb/app/sprouts-money-expense-budget/id1613127475?uo=4"
-      },
-      {
-        "id": "6760672345",
-        "name": "Squirrlo - Budget Planner",
-        "url": "https://apps.apple.com/us/app/squirrlo-budget-planner/id6760672345?uo=4"
       },
       {
         "id": "485692917",
@@ -12396,6 +12336,11 @@
         "id": "6746374958",
         "name": "Suivi des Dépenses - iExpenses",
         "url": "https://apps.apple.com/fr/app/suivi-des-d%C3%A9penses-iexpenses/id6746374958?uo=4"
+      },
+      {
+        "id": "6739469411",
+        "name": "Suivi des dépenses - Mocy",
+        "url": "https://apps.apple.com/fr/app/suivi-des-d%C3%A9penses-mocy/id6739469411?uo=4"
       },
       {
         "id": "6818782789",
@@ -12658,11 +12603,6 @@
         "url": "https://apps.apple.com/br/app/tapdin-controle-de-gastos/id6757590050?uo=4"
       },
       {
-        "id": "6796815600",
-        "name": "TapExpense: Expense Tracker",
-        "url": "https://apps.apple.com/us/app/tapexpense-expense-tracker/id6796815600?uo=4"
-      },
-      {
         "id": "6818082575",
         "name": "TapFin : Suivi des dépenses",
         "url": "https://apps.apple.com/fr/app/tapfin-suivi-des-d%C3%A9penses/id6818082575?uo=4"
@@ -12794,8 +12734,8 @@
       },
       {
         "id": "921590251",
-        "name": "Toshl Finance - Best Budget",
-        "url": "https://apps.apple.com/us/app/toshl-finance-best-budget/id921590251?uo=4"
+        "name": "Toshl Finanzas - mis cuentas",
+        "url": "https://apps.apple.com/es/app/toshl-finanzas-mis-cuentas/id921590251?uo=4"
       },
       {
         "id": "673659438",
@@ -12888,6 +12828,11 @@
         "url": "https://apps.apple.com/sa/app/travel-spend-trip-budget/id6761303975?uo=4"
       },
       {
+        "id": "1457443074",
+        "name": "TravelBudget - Expense tracker",
+        "url": "https://apps.apple.com/us/app/travelbudget-expense-tracker/id1457443074?uo=4"
+      },
+      {
         "id": "6791997801",
         "name": "Travelist",
         "url": "https://apps.apple.com/pl/app/travelist/id6791997801?uo=4"
@@ -12944,8 +12889,8 @@
       },
       {
         "id": "896518806",
-        "name": "Tripcoin - Orçamento de viagem",
-        "url": "https://apps.apple.com/br/app/tripcoin-or%C3%A7amento-de-viagem/id896518806?uo=4"
+        "name": "Tripcoin - Travel budget",
+        "url": "https://apps.apple.com/us/app/tripcoin-travel-budget/id896518806?uo=4"
       },
       {
         "id": "6818445035",
@@ -13103,11 +13048,6 @@
         "url": "https://apps.apple.com/pl/app/veryfi-receipts-ocr-expenses/id804152735?uo=4"
       },
       {
-        "id": "6785534576",
-        "name": "Vesi: AI Expense Tracker",
-        "url": "https://apps.apple.com/us/app/vesi-ai-expense-tracker/id6785534576?uo=4"
-      },
-      {
         "id": "988975487",
         "name": "VExpenses - Gestão de Despesas",
         "url": "https://apps.apple.com/mx/app/vexpenses-gest%C3%A3o-de-despesas/id988975487?uo=4"
@@ -13158,9 +13098,14 @@
         "url": "https://apps.apple.com/tw/app/voicash-ai-%E8%AF%AD%E9%9F%B3%E8%AE%B0%E8%B4%A6-%E6%94%AF%E5%87%BA%E7%AE%A1%E7%90%86/id6747767199?uo=4"
       },
       {
+        "id": "6772868579",
+        "name": "Voice Expense Tracker: Centee",
+        "url": "https://apps.apple.com/us/app/voice-expense-tracker-centee/id6772868579?uo=4"
+      },
+      {
         "id": "6743374254",
-        "name": "Voice Sheet: Expense Tracker",
-        "url": "https://apps.apple.com/us/app/voice-sheet-expense-tracker/id6743374254?uo=4"
+        "name": "Voice Sheet: Gestione Spese",
+        "url": "https://apps.apple.com/it/app/voice-sheet-gestione-spese/id6743374254?uo=4"
       },
       {
         "id": "6790868389",
@@ -13196,6 +13141,11 @@
         "id": "6756102325",
         "name": "Waget: Budget Expense Tracker",
         "url": "https://apps.apple.com/ua/app/waget-budget-expense-tracker/id6756102325?uo=4"
+      },
+      {
+        "id": "6755092527",
+        "name": "Wallee - Gestione Spese",
+        "url": "https://apps.apple.com/it/app/wallee-gestione-spese/id6755092527?uo=4"
       },
       {
         "id": "6761514471",
@@ -13463,6 +13413,11 @@
         "url": "https://apps.apple.com/ua/app/whales-finance-money-tracker/id6818874045?uo=4"
       },
       {
+        "id": "6818541587",
+        "name": "WhereItWent: Ausgaben-Tracker",
+        "url": "https://apps.apple.com/de/app/whereitwent-ausgaben-tracker/id6818541587?uo=4"
+      },
+      {
         "id": "6754668589",
         "name": "Where’s Cheaper? Price Tracker",
         "url": "https://apps.apple.com/sa/app/wheres-cheaper-price-tracker/id6754668589?uo=4"
@@ -13566,11 +13521,6 @@
         "id": "290874373",
         "name": "XpenseTracker",
         "url": "https://apps.apple.com/us/app/xpensetracker/id290874373?uo=4"
-      },
-      {
-        "id": "6797014022",
-        "name": "Yearn: Paycheck Budget Planner",
-        "url": "https://apps.apple.com/us/app/yearn-paycheck-budget-planner/id6797014022?uo=4"
       },
       {
         "id": "6819653146",
@@ -13684,8 +13634,8 @@
       },
       {
         "id": "6759937538",
-        "name": "ZeroBudget: Expense Tracker",
-        "url": "https://apps.apple.com/us/app/zerobudget-expense-tracker/id6759937538?uo=4"
+        "name": "ZeroBudget: Mis gastos diarios",
+        "url": "https://apps.apple.com/mx/app/zerobudget-mis-gastos-diarios/id6759937538?uo=4"
       },
       {
         "id": "6760891467",
@@ -14036,6 +13986,11 @@
         "id": "6760479354",
         "name": "かんたん家計簿 - 人気のシンプルな簡単家計簿",
         "url": "https://apps.apple.com/jp/app/%E3%81%8B%E3%82%93%E3%81%9F%E3%82%93%E5%AE%B6%E8%A8%88%E7%B0%BF-%E4%BA%BA%E6%B0%97%E3%81%AE%E3%82%B7%E3%83%B3%E3%83%97%E3%83%AB%E3%81%AA%E7%B0%A1%E5%8D%98%E5%AE%B6%E8%A8%88%E7%B0%BF/id6760479354?uo=4"
+      },
+      {
+        "id": "476792478",
+        "name": "かんたん家計簿 - 収支管理 支出記録",
+        "url": "https://apps.apple.com/jp/app/%E3%81%8B%E3%82%93%E3%81%9F%E3%82%93%E5%AE%B6%E8%A8%88%E7%B0%BF-%E5%8F%8E%E6%94%AF%E7%AE%A1%E7%90%86-%E6%94%AF%E5%87%BA%E8%A8%98%E9%8C%B2/id476792478?uo=4"
       },
       {
         "id": "6811246947",
@@ -14456,6 +14411,11 @@
         "id": "6841355817",
         "name": "出一張嘴記帳 - 簡單清楚一句搞定的懶人福音",
         "url": "https://apps.apple.com/tw/app/%E5%87%BA%E4%B8%80%E5%BC%B5%E5%98%B4%E8%A8%98%E5%B8%B3-%E7%B0%A1%E5%96%AE%E6%B8%85%E6%A5%9A%E4%B8%80%E5%8F%A5%E6%90%9E%E5%AE%9A%E7%9A%84%E6%87%B6%E4%BA%BA%E7%A6%8F%E9%9F%B3/id6841355817?uo=4"
+      },
+      {
+        "id": "6753856530",
+        "name": "出口成帳 - 語音記帳簡單直接天天記",
+        "url": "https://apps.apple.com/tw/app/%E5%87%BA%E5%8F%A3%E6%88%90%E5%B8%B3-%E8%AA%9E%E9%9F%B3%E8%A8%98%E5%B8%B3%E7%B0%A1%E5%96%AE%E7%9B%B4%E6%8E%A5%E5%A4%A9%E5%A4%A9%E8%A8%98/id6753856530?uo=4"
       },
       {
         "id": "1113869326",
@@ -15086,6 +15046,11 @@
         "id": "1599296964",
         "name": "記帳手帳 - 記帳本記帳軟體",
         "url": "https://apps.apple.com/tw/app/%E8%A8%98%E5%B8%B3%E6%89%8B%E5%B8%B3-%E8%A8%98%E5%B8%B3%E6%9C%AC%E8%A8%98%E5%B8%B3%E8%BB%9F%E9%AB%94/id1599296964?uo=4"
+      },
+      {
+        "id": "6757837510",
+        "name": "記帳日曆 - 家庭收支帳本、預算管理與省錢儲蓄、零用錢紀錄簿",
+        "url": "https://apps.apple.com/tw/app/%E8%A8%98%E5%B8%B3%E6%97%A5%E6%9B%86-%E5%AE%B6%E5%BA%AD%E6%94%B6%E6%94%AF%E5%B8%B3%E6%9C%AC-%E9%A0%90%E7%AE%97%E7%AE%A1%E7%90%86%E8%88%87%E7%9C%81%E9%8C%A2%E5%84%B2%E8%93%84-%E9%9B%B6%E7%94%A8%E9%8C%A2%E7%B4%80%E9%8C%84%E7%B0%BF/id6757837510?uo=4"
       },
       {
         "id": "6819931993",
